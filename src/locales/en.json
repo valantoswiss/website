@@ -76,7 +76,7 @@
       },
       {
         "t": "Example",
-        "d": "3 people: 1 × free seat, plus 1 × Marketer and 1 × Valuer = CHF 160.– per month, excl. VAT. Thanks to the cap, five valuers at one location pay only CHF 300.– (instead of CHF 450.–). Seats can be added or removed at any time."
+        "d": "3 people: 1 × free seat, plus 1 × Marketer and 1 × Valuer = CHF 160.– per month, excl. VAT. From the first paid seat, the free-tier limits are lifted for the whole account while the first seat stays free forever. Thanks to the cap, five valuers at one location pay only CHF 300.– (instead of CHF 450.–). Seats can be added or removed at any time."
       }
     ],
     "plans": [
@@ -92,7 +92,7 @@
         "price": "CHF 90.–",
         "per": "per user / mo.",
         "cap": "max. CHF 300.– per office location",
-        "features": ["Valuations using real value, income value and residual value", "Property base data", "Appraisal dossier as PDF"]
+        "features": ["Valuations using real value, income value and residual value", "Property base data", "Appraisal dossier as PDF", "Unlimited valuations & PDF exports – no fee per appraisal"]
       },
       {
         "name": "Specialist",

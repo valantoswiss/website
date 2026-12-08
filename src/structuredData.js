@@ -108,8 +108,8 @@ export const softwareApplication = {
     plan(
       'Bewerter',
       90,
-      'Bewertungen nach Realwert, Ertragswert und Residualwert, Liegenschaften-Grunddaten, ' +
-        'Gutachten-Dossier als PDF. ' +
+      'Unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert, Liegenschaften-Grunddaten, ' +
+        'unlimitierte Gutachten-Dossiers als PDF (keine Gebühr pro Gutachten). ' +
         'Max. CHF 300 pro Bürostandort und Monat.',
     ),
     plan(

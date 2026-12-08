@@ -270,7 +270,7 @@ function Features() {
                     alt={t(`shots.${s.key}.cropAlt`)}
                     width={s.width}
                     height={s.height}
-                    loading="lazy"
+                    decoding="async"
                     // Nur das erste Beispiel-Bild bevorzugt laden (klein
                     // geschrieben, siehe fetchpriority im Hero).
                     fetchpriority={idx === 0 ? 'high' : undefined}
@@ -381,7 +381,7 @@ function Pricing() {
           {/* Drei gleichwertige Karten (App-Feedback #473): Bewerter und Vermarkter
               sind zwei Zielgruppen, keine Rangfolge – Spezialist ist die
               Kombination aus beiden. Darum weder Badge noch hervorgehobene
-              Spalte, und alle drei CTAs in derselben Textlink-Variante. */}
+              Spalte, und alle drei CTAs im selben eckigen Outline-Button-Stil. */}
           {plans.map((p, i) => (
             <div className="plan" key={i}>
               <h3 className="plan__name">{p.name}</h3>

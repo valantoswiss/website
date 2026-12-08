@@ -76,7 +76,7 @@
       },
       {
         "t": "Beispiel",
-        "d": "3 Personen: 1 × Gratis-Sitzplatz, dazu 1 × Vermarkter und 1 × Bewerter = CHF 160.– pro Monat, exkl. MwSt. Dank der Obergrenze zahlen fünf Bewerter an einem Standort nur CHF 300.– (statt CHF 450.–). Sitzplätze lassen sich jederzeit hinzufügen oder entfernen."
+        "d": "3 Personen: 1 × Gratis-Sitzplatz, dazu 1 × Vermarkter und 1 × Bewerter = CHF 160.– pro Monat, exkl. MwSt. Ab dem ersten bezahlten Sitzplatz entfallen die Gratis-Limits für das ganze Konto, der erste Sitzplatz bleibt dauerhaft gratis. Dank der Obergrenze zahlen fünf Bewerter an einem Standort nur CHF 300.– (statt CHF 450.–). Sitzplätze lassen sich jederzeit hinzufügen oder entfernen."
       }
     ],
     "plans": [
@@ -92,7 +92,7 @@
         "price": "CHF 90.–",
         "per": "pro Benutzer / Mt.",
         "cap": "max. CHF 300.– pro Bürostandort",
-        "features": ["Bewertungen nach Realwert, Ertragswert und Residualwert", "Liegenschaften-Grunddaten", "Gutachten-Dossier als PDF"]
+        "features": ["Bewertungen nach Realwert, Ertragswert und Residualwert", "Liegenschaften-Grunddaten", "Gutachten-Dossier als PDF", "Unlimitierte Bewertungen & PDF-Exporte – keine Gebühr pro Gutachten"]
       },
       {
         "name": "Spezialist",
