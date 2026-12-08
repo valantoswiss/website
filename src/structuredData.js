@@ -81,8 +81,9 @@ export const softwareApplication = {
     'in der Schweiz, datenschutzkonform nach revDSG.',
   featureList: [
     'Liegenschaften erfassen – alle Objekte mit vollständigem Dossier an einem Ort',
-    'Bewertungen mit Dossier – Verkehrswert nach Realwert mit Altersentwertung nach Bauteilen, ' +
-      'Ertragswert und Residualwert, gewichtet in Prozent; Gutachten als PDF',
+    'Bewertungen mit Dossier – Verkehrswert nach Realwert mit Altersentwertung nach Bauteilen ' +
+      '(auch für mehrere Gebäude), Ertragswert und Residualwert, inkl. SIREA-Lageklassen, Baurecht, ' +
+      'Wohnrecht, Nutzniessung und Standortdaten aus Bundesquellen; Gutachten als PDF',
     'Neubauprojekte – Projekte anlegen, Einheiten erfassen, Verkaufsstand im Blick',
     'Landingpages – eigene Vermarktungsseite für jedes Objekt',
     'Verkäufer-Portal – Verkäufer sehen den Stand jederzeit selbst',
@@ -108,9 +109,9 @@ export const softwareApplication = {
     plan(
       'Bewerter',
       90,
-      'Unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert, Liegenschaften-Grunddaten, ' +
-        'unlimitierte Gutachten-Dossiers als PDF (keine Gebühr pro Gutachten). ' +
-        'Max. CHF 300 pro Bürostandort und Monat.',
+      'Unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert (inkl. Baurecht, Wohnrecht, ' +
+        'SIREA-Lageklassen, Bundes-Standortdaten und Textbausteinen), unlimitierte Gutachten-Dossiers als PDF ' +
+        '(keine Gebühr pro Gutachten). Max. CHF 300 pro Bürostandort und Monat.',
     ),
     plan(
       'Spezialist',
