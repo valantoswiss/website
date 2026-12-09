@@ -176,7 +176,7 @@ button:focus-visible,
 }
 
 /* Formular-Absenden (z. B. /kontakt): Petrol statt Terracotta. Die
-   Terracotta-Fläche ist dem einen Primär-CTA «Gratis-Konto erstellen»
+   Terracotta-Fläche ist dem einen Primär-CTA «Kostenlos testen»
    vorbehalten (Handout C1) – der Kontakt-Button zog beim globalen
    .btn-primary-Umbau nur versehentlich mit. */
 .btn-form {
