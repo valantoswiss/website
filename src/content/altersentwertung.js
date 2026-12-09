@@ -22,8 +22,8 @@ export const article = {
   title: 'Altersentwertung nach Bauteilen: So wird der Realwert nachvollziehbar',
   stand: 'Stand: Dezember 2026',
   metaDescription:
-    'Im Realwert einer Liegenschaft steckt eine Zahl, über die oft gestritten wird: die Altersentwertung. ' +
-    'Wer sie nach Bauteilen rechnet, zeigt auf einen Blick, wo das Gebäude Wert verloren hat – und wo eine Renovation ihn zurückgebracht hat.',
+    'Wer die Altersentwertung nach Bauteilen rechnet, kann sie im Gutachten begründen. ' +
+    'Mit Richtwerten für Wohngebäude und einem Rechenbeispiel.',
   lead:
     'Im Realwert einer Liegenschaft steckt eine Zahl, über die oft gestritten wird: die Altersentwertung. Wer sie pauschal schätzt, kann sie schwer begründen. Wer sie nach Bauteilen rechnet, zeigt auf einen Blick, wo das Gebäude Wert verloren hat – und wo eine Renovation ihn zurückgebracht hat.',
   summary: {
