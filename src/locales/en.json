@@ -23,6 +23,7 @@
     "forwho": "Who it's for",
     "pricing": "Pricing",
     "faq": "FAQ",
+    "knowledge": "Knowledge",
     "about": "About",
     "login": "Login",
     "try": "Create free account",
@@ -186,5 +187,14 @@
       "p1": "We develop Valanto together with the people who use it."
     },
     "contact": "Questions? You can reach us at:"
+  },
+  "knowledge": {
+    "metaTitle": "Knowledge – Valanto",
+    "metaDescription": "Expert articles on property valuation in Switzerland: methods, reference values and worked examples from valuation practice.",
+    "h1": "Knowledge",
+    "intro": "Methods, reference values and worked examples for property valuation in Switzerland – as we apply them in Valanto.",
+    "read": "Read article",
+    "crumbsLabel": "Breadcrumb",
+    "germanOnly": "This article is only available in German."
   }
 }

@@ -8,6 +8,11 @@
    Bürostandort (Stand 17.10.2026). */
 
 import de from './locales/de.json'
+import {
+  article as altersentwertung,
+  DATE_PUBLISHED,
+  PATH as ARTICLE_PATH,
+} from './content/altersentwertung.js'
 
 const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://valanto.ch').replace(/\/$/, '')
 
@@ -132,6 +137,41 @@ export const faqPage = {
   inLanguage: 'de-CH',
   isPartOf: { '@id': website['@id'] },
   mainEntity: de.faq.items.map(({ q, a }) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
+  })),
+}
+
+/* Wissens-Artikel «Altersentwertung nach Bauteilen» (src/pages/WissenArtikel.jsx):
+   Article und FAQPage aus demselben Text wie die Seite (src/content/
+   altersentwertung.js) – Fragen und Antworten sind zeichengleich. Autorin ist
+   die Organisation; eine Person nennt der Artikel nicht. */
+const articleUrl = `${SITE_URL}${ARTICLE_PATH}`
+
+export const knowledgeArticle = {
+  '@type': 'Article',
+  '@id': `${articleUrl}#article`,
+  headline: altersentwertung.title,
+  description: altersentwertung.metaDescription,
+  url: articleUrl,
+  mainEntityOfPage: articleUrl,
+  inLanguage: 'de-CH',
+  datePublished: DATE_PUBLISHED,
+  dateModified: DATE_PUBLISHED,
+  author: { '@id': organization['@id'] },
+  publisher: { '@id': organization['@id'] },
+  isPartOf: { '@id': website['@id'] },
+  image: `${SITE_URL}/og-image.png`,
+}
+
+export const knowledgeFaqPage = {
+  '@type': 'FAQPage',
+  '@id': `${articleUrl}#faq`,
+  url: articleUrl,
+  inLanguage: 'de-CH',
+  isPartOf: { '@id': website['@id'] },
+  mainEntity: altersentwertung.faq.items.map(({ q, a }) => ({
     '@type': 'Question',
     name: q,
     acceptedAnswer: { '@type': 'Answer', text: a },

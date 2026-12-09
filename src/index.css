@@ -1657,6 +1657,348 @@ button:focus-visible,
 }
 
 /* ============================================================
+   WISSEN (Übersicht und Artikel)
+   Lesespalte wie die Rechtsseiten, Fliesstext auf ca. 70 Zeichen begrenzt.
+   Tabellen nutzen die volle Spalte und scrollen auf schmalen Schirmen im
+   eigenen Rahmen (.article__table).
+   ============================================================ */
+
+.article-page {
+  padding: calc(48px + var(--g) * 4) var(--pad-x) calc(72px + var(--g) * 4);
+}
+.article-page__inner {
+  max-width: calc(760px + var(--g) * 10);
+  margin: 0 auto;
+}
+
+.article__crumbs {
+  font-size: calc(14px + var(--g) * 0.2);
+  font-weight: 600;
+  margin-bottom: calc(20px + var(--g));
+}
+.article__crumbs a {
+  color: var(--teal-text);
+  text-underline-offset: 3px;
+}
+.article__langnote,
+.knowledge__langnote {
+  font-size: calc(14px + var(--g) * 0.2);
+  color: var(--text-soft);
+  border-left: 3px solid var(--teal);
+  padding: 4px 0 4px 12px;
+  margin-bottom: 24px;
+}
+.knowledge__langnote {
+  margin: 12px 0 0;
+}
+
+.article__head {
+  margin-bottom: calc(28px + var(--g));
+}
+.article h1,
+.knowledge__h1 {
+  font-size: clamp(30px, 0.125rem + 3.74vw, 44px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.article__stand {
+  margin-top: 12px;
+  font-size: calc(14px + var(--g) * 0.2);
+  color: var(--muted);
+}
+
+.article p,
+.article li {
+  font-size: calc(17px + var(--g) * 0.3);
+  line-height: 1.7;
+  color: var(--text);
+  text-wrap: pretty;
+}
+/* em statt ch: Archivos «0» ist breit, 68ch ergaben rund 86 Zeichen pro
+   Zeile. 33em sind bei 17 px rund 70 Zeichen Fliesstext. */
+.article p {
+  max-width: 33em;
+  margin-bottom: 16px;
+}
+.article strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.article .article__lead {
+  font-size: calc(19px + var(--g) * 0.35);
+  line-height: 1.6;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+.article .article__summary {
+  max-width: 37em;
+  background: var(--panel);
+  border-left: 3px solid var(--teal);
+  padding: calc(20px + var(--g) * 0.5) calc(24px + var(--g) * 0.6);
+  margin-bottom: 8px;
+}
+
+.article h2 {
+  font-size: calc(24px + var(--g) * 0.5);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-wrap: balance;
+  margin-top: calc(48px + var(--g) * 1.5);
+  margin-bottom: 14px;
+}
+.article h3 {
+  font-size: calc(18px + var(--g) * 0.3);
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--teal-text);
+  margin-top: calc(32px + var(--g));
+  margin-bottom: 12px;
+}
+
+/* Formeln: hervorgehoben, aber als Fliesstext – die Zeichen ÷ und × lesen
+   sich in Archivo sauber, eine Formelschrift braucht es nicht. */
+.article__formulas {
+  max-width: 37em;
+  background: var(--panel);
+  border-left: 3px solid var(--teal);
+  padding: calc(18px + var(--g) * 0.5) calc(24px + var(--g) * 0.6);
+  margin: 8px 0 24px;
+}
+.article .article__formulas p {
+  max-width: none;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.article .article__formulas p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Tabellen ---- */
+
+.article__table {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 4px 0 28px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  /* Scroll-Schatten: zeigt auf dem Handy, dass seitlich noch Spalten folgen.
+     Die Papier-Verläufe («local») wandern mit dem Inhalt und decken den
+     Schatten («scroll») ab, sobald der Rand erreicht ist. */
+  /* rgba(250, 247, 242, 0) ist --bg transparent – bei Änderung von --bg nachziehen. */
+  background:
+    linear-gradient(to right, var(--bg) 30%, rgba(250, 247, 242, 0)) left center / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg) 30%, rgba(250, 247, 242, 0)) right center / 40px 100% no-repeat local,
+    linear-gradient(to right, rgba(35, 38, 45, 0.16), rgba(35, 38, 45, 0)) left center / 14px 100% no-repeat scroll,
+    linear-gradient(to left, rgba(35, 38, 45, 0.16), rgba(35, 38, 45, 0)) right center / 14px 100% no-repeat scroll;
+}
+.article__table:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+.article__tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: calc(15.5px + var(--g) * 0.25);
+  line-height: 1.5;
+  color: var(--text);
+}
+.article__tbl--values {
+  min-width: 540px;
+}
+.article__tbl--example {
+  min-width: 600px;
+}
+.article__tbl th,
+.article__tbl td {
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line-soft);
+}
+.article__tbl th:first-child,
+.article__tbl td:first-child {
+  padding-left: 0;
+}
+.article__tbl th:last-child,
+.article__tbl td:last-child {
+  padding-right: 0;
+}
+.article__tbl thead th {
+  font-size: calc(13.5px + var(--g) * 0.2);
+  font-weight: 600;
+  color: var(--text-soft);
+  vertical-align: bottom;
+}
+.article__tbl tbody th {
+  font-weight: 600;
+  color: var(--ink);
+}
+.article__tbl tbody tr:last-child th,
+.article__tbl tbody tr:last-child td {
+  border-bottom: none;
+}
+.article__tbl .num {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.article__tbl tfoot th,
+.article__tbl tfoot td {
+  font-weight: 700;
+  color: var(--ink);
+  border-top: 1px solid var(--ink);
+  border-bottom: none;
+}
+.article__parts {
+  list-style: none;
+}
+.article .article__parts li {
+  font-size: inherit;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+/* ---- Rechenbeispiel: Wirkung der Renovationen ---- */
+
+.article__effect {
+  border-left: 3px solid var(--teal);
+  padding-left: calc(20px + var(--g) * 0.5);
+  margin-bottom: 20px;
+}
+.article .article__effect p {
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.article .article__effect p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Praxis-Punkte: eckige Marken statt Bullets ---- */
+
+.article__points {
+  list-style: none;
+}
+.article .article__points li {
+  max-width: 33em;
+}
+.article__points li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 14px;
+}
+.article__points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.68em;
+  width: 7px;
+  height: 7px;
+  background: var(--teal);
+}
+
+/* ---- Häufige Fragen ---- */
+
+.article__faq-item {
+  border-top: 1px solid var(--line-soft);
+  padding-top: 4px;
+}
+.article__faq-item:last-child {
+  border-bottom: 1px solid var(--line-soft);
+  padding-bottom: 8px;
+}
+.article .article__faq-item h3 {
+  color: var(--ink);
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+/* ---- Übersicht ---- */
+
+.knowledge__intro {
+  margin-top: 16px;
+  font-size: calc(18px + var(--g) * 0.3);
+  line-height: 1.6;
+  color: var(--text);
+  max-width: 60ch;
+}
+.knowledge__list {
+  list-style: none;
+  margin-top: calc(36px + var(--g) * 1.5);
+}
+.knowledge__card {
+  display: grid;
+  gap: 10px;
+  padding: calc(26px + var(--g) * 0.8) calc(28px + var(--g) * 0.8);
+  border: 1px solid var(--line-soft);
+  border-top: 3px solid var(--teal);
+  background: #fff;
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.18s ease;
+}
+.knowledge__card:hover {
+  border-color: var(--teal);
+}
+.knowledge__card-title {
+  font-size: calc(22px + var(--g) * 0.5);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.knowledge__card-stand {
+  font-size: calc(14px + var(--g) * 0.2);
+  color: var(--muted);
+}
+.knowledge__card-lead {
+  font-size: calc(16px + var(--g) * 0.3);
+  line-height: 1.65;
+  max-width: 33em;
+}
+.knowledge__card-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  font-size: calc(15.5px + var(--g) * 0.25);
+  font-weight: 600;
+  color: var(--teal-text);
+}
+.knowledge__card:hover .knowledge__card-more {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 560px) {
+  .article p,
+  .article li {
+    font-size: 16.5px;
+  }
+  .article .article__lead {
+    font-size: 18px;
+  }
+  .article h2 {
+    font-size: 22px;
+    margin-top: 40px;
+  }
+  .article .article__summary,
+  .article__formulas {
+    padding: 16px 18px;
+  }
+  .knowledge__card {
+    padding: 22px 20px;
+  }
+}
+
+/* ============================================================
    VOLLE BREITE (ab 1281 px)
    Bis 1280 px rendert die Seite wie vor dem Umbau. Darüber wachsen Rand,
    Raster, Abstände und Schriftgrade mit (--g, siehe :root); Fliesstexte
