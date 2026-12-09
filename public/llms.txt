@@ -66,6 +66,8 @@ Deutsch. Die Oberfläche lässt sich auch auf Englisch nutzen; Gutachten, Dossie
 
 - [Startseite](https://valanto.ch/): Funktionen, Zielgruppen, Preise sowie Fragen und Antworten
 - [Über Valanto](https://valanto.ch/ueber-uns/): Herkunft aus der Schweizer Bewertungspraxis
+- [Wissen](https://valanto.ch/wissen/): Fachartikel zur Immobilienbewertung
+- [Altersentwertung nach Bauteilen: So wird der Realwert nachvollziehbar](https://valanto.ch/wissen/altersentwertung-nach-bauteilen/): Altersentwertung im Realwert nach Bauteilen statt pauschal über das wirtschaftliche Alter, mit Richtwerten (Anteile und Lebensdauern) für Wohngebäude und einem Rechenbeispiel
 - [Kontakt](https://valanto.ch/kontakt/): Kontaktformular und Adresse
 - [Impressum](https://valanto.ch/impressum/): Betreiberin, Handelsregister, UID
 - [Datenschutzerklärung](https://valanto.ch/datenschutz/): Datenbearbeitung nach revDSG

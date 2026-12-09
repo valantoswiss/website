@@ -23,6 +23,7 @@
     "forwho": "Pour qui",
     "pricing": "Tarifs",
     "faq": "Questions",
+    "knowledge": "Savoir",
     "about": "À propos",
     "login": "Connexion",
     "try": "Créer un compte gratuit",
@@ -186,5 +187,14 @@
       "p1": "Nous développons Valanto en dialogue avec celles et ceux qui l'utilisent."
     },
     "contact": "Des questions ? Vous pouvez nous joindre :"
+  },
+  "knowledge": {
+    "metaTitle": "Savoir – Valanto",
+    "metaDescription": "[Texte à venir]",
+    "h1": "Savoir",
+    "intro": "[Texte à venir]",
+    "read": "Lire l’article",
+    "crumbsLabel": "Fil d’Ariane",
+    "germanOnly": "Cet article est disponible uniquement en allemand."
   }
 }

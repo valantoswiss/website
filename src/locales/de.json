@@ -23,6 +23,7 @@
     "forwho": "Für wen",
     "pricing": "Preise",
     "faq": "Fragen",
+    "knowledge": "Wissen",
     "about": "Über uns",
     "login": "Login",
     "try": "Gratis-Konto erstellen",
@@ -186,5 +187,14 @@
       "p1": "Wir entwickeln Valanto im Dialog mit Anwenderinnen und Anwendern."
     },
     "contact": "Fragen? Wir sind erreichbar:"
+  },
+  "knowledge": {
+    "metaTitle": "Wissen – Valanto",
+    "metaDescription": "[Text folgt]",
+    "h1": "Wissen",
+    "intro": "[Text folgt]",
+    "read": "Artikel lesen",
+    "crumbsLabel": "Brotkrumen",
+    "germanOnly": "Dieser Artikel ist nur auf Deutsch verfügbar."
   }
 }
