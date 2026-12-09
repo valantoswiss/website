@@ -996,31 +996,28 @@ button:focus-visible,
   color: var(--teal-text);
   font-weight: 700;
 }
-/* Alle drei Spalten führen mit demselben Textlink – ein gefüllter Button in
-   nur einer Spalte würde wieder eine Rangfolge behaupten. Die Terracotta-Fläche
+/* Alle drei Spalten führen mit demselben eckigen Outline-Button – ein gefüllter
+   Button in nur einer Spalte würde eine Rangfolge behaupten. Die Terracotta-Fläche
    bleibt dem Primär-CTA in Hero und Abschluss vorbehalten (Handout A1). */
 .plan__cta {
   margin-top: calc(26px + var(--g));
   align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: calc(11px + var(--g) * 0.2) calc(22px + var(--g) * 0.5);
+  border: 1px solid var(--ink);
+  background: transparent;
   font-size: calc(15.5px + var(--g) * 0.25);
   font-weight: 700;
   color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  transition: color 0.18s ease;
-}
-/* wie .cta-textlink: 44 px Trefferfläche ohne Layoutverschiebung. In
-   @supports, weil margin-top var() enthält: Ohne lh-Unterstützung fiele die
-   Deklaration sonst auf 0 statt auf den Wert oben zurück. */
-@supports (height: 1lh) {
-  .plan__cta {
-    padding-block: calc((44px - 1lh) / 2);
-    margin-top: calc(26px + var(--g) - (44px - 1lh) / 2);
-    margin-bottom: calc((44px - 1lh) / -2);
-  }
+  text-decoration: none;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
 .plan__cta:hover {
-  color: var(--accent-deep);
+  background: var(--ink);
+  color: var(--bg);
 }
 /* Fuss desselben Blocks, darum ohne Abstand und ohne obere Kante. */
 .pricing__notes {

@@ -7,7 +7,7 @@ Betreiberin: Felsberg Consulting GmbH, Felsbergstrasse 2, 8625 Gossau ZH, Schwei
 ## Funktionen
 
 - Liegenschaften erfassen: alle Objekte mit vollständigem Dossier an einem Ort.
-- Bewertungen mit Dossier: nachvollziehbare Verkehrswert-Bewertungen nach Realwert (mit Altersentwertung nach Bauteilen), Ertragswert und Residualwert, gewichtet in Prozent, ausgegeben als Gutachten-Dossier im PDF-Format.
+- Bewertungen mit Dossier: nachvollziehbare Verkehrswert-Bewertungen nach Realwert (mit Altersentwertung nach Bauteilen, auch für mehrere Gebäude), Ertragswert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, Standortdaten aus Bundesquellen und Textbausteinen, ausgegeben als Gutachten-Dossier im PDF-Format.
 - Neubauprojekte: Projekte anlegen, Einheiten erfassen, Verkaufsstand im Blick behalten.
 - Landingpages: für jedes Objekt eine eigene Vermarktungsseite, ohne Webagentur.
 - Verkäufer-Portal: Verkäufer sehen den Stand ihres Verkaufs jederzeit selbst.
@@ -16,23 +16,23 @@ Betreiberin: Felsberg Consulting GmbH, Felsbergstrasse 2, 8625 Gossau ZH, Schwei
 ## Zielgruppen
 
 - Vermarkter: vermarkten, Projekte steuern, Verkäufer auf dem Laufenden halten.
-- Bewerter: nachvollziehbare Bewertungen mit professionellem Dossier. Realwert mit Altersentwertung nach Bauteilen, Ertragswert und Residualwert – gewichtet in Prozent, nachvollziehbar gerechnet, nicht geschätzt.
+- Bewerter: Realwert mit Bauteil-Altersentwertung (auch bei mehreren Gebäuden), Ertragswert und Residualwert – gewichtet in Prozent, nachvollziehbar gerechnet statt geschätzt. Mit SIREA-Lageklassen, Baurecht, Wohnrecht und Nutzniessung, Standortdaten aus Bundesquellen, eigenen Textbausteinen sowie Versionierung und Abschluss-Freigabe. Als fertiges PDF-Gutachten im eigenen Auftritt.
 - Spezialisten, die beides machen: alle Module in einer Plattform.
 
 ## Preise
 
 Preis pro Benutzer und Monat, exkl. MwSt., mit Obergrenze pro Bürostandort und Paket, monatlich kündbar. Ein Konto pro Firma (ein Bürostandort entspricht einem Konto), ein Paket pro Benutzer; Pakete dürfen gemischt werden. Die Obergrenze gilt je Paket und Standort: 4 Bewerter und 3 Vermarkter an einem Standort zahlen 300 + 200 = CHF 500 pro Monat. Mehrere Standorte, Filialnetze und andere Modelle: Pauschallösung auf Anfrage.
 
-- Gratis-Sitzplatz: CHF 0 – ein Sitzplatz pro Firma mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt, ohne Zeitlimit und ohne Kreditkarte.
+- Gratis-Sitzplatz: CHF 0 – ein Sitzplatz pro Firma mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt, ohne Zeitlimit und ohne Kreditkarte. Ab dem ersten bezahlten Sitzplatz entfallen die Gratis-Limits für das ganze Konto, der erste Sitzplatz bleibt dauerhaft gratis.
 - Vermarkter: CHF 70 pro Benutzer und Monat, max. CHF 200 pro Bürostandort – Liegenschaften und Dossier, Neubauprojekte, Landingpages, Verkäufer-Portal.
-- Bewerter: CHF 90 pro Benutzer und Monat, max. CHF 300 pro Bürostandort – Bewertungen nach Realwert, Ertragswert und Residualwert, Liegenschaften-Grunddaten, Gutachten-Dossier als PDF.
+- Bewerter: CHF 90 pro Benutzer und Monat, max. CHF 300 pro Bürostandort – unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert (inkl. Baurecht, Wohnrecht, SIREA-Lageklassen, Bundes-Standortdaten und Textbausteinen), unlimitierte Gutachten-Dossiers als PDF mit eigenem Logo und Verbandslogos (keine Gebühr pro Gutachten).
 - Spezialist: CHF 140 pro Benutzer und Monat, max. CHF 450 pro Bürostandort – alles aus Vermarkter plus Bewertungen mit Dossier.
 
 ## Fragen und Antworten
 
 ### Welche Bewertungsmethoden bietet Valanto?
 
-Realwert mit Altersentwertung nach Bauteilen, Ertragswert und Residualwert. Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent. Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht.
+Realwert mit Altersentwertung nach Bauteilen (auch für mehrere Gebäude auf einer Parzelle), Ertragswert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, temporärer Nutzung und Standortdaten aus Bundesquellen. Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent. Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht.
 
 ### Woher kommt der Verkehrswert?
 

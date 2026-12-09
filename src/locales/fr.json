@@ -49,7 +49,7 @@
     "intro": "Plutôt que trois logiciels et une double saisie : avec Valanto, vous travaillez de bout en bout au même endroit – de la première estimation jusqu'à la commercialisation finale.",
     "items": [
       { "t": "Saisir les biens", "d": "Tous vos biens au même endroit – chacun avec un dossier complet. Vous retrouvez tout quand vous en avez besoin." },
-      { "t": "Estimations avec dossier", "d": "Réalisez des estimations traçables et exportez-les sous forme de dossier soigné – prêtes pour vos clients." },
+      { "t": "Estimations avec dossier", "d": "Valeur réelle avec dépréciation par éléments (aussi pour plusieurs bâtiments), valeur de rendement et valeur résiduelle – avec droit de superficie, droit d'habitation, données de localisation fédérales et rapport d'expertise PDF prêt à l'emploi." },
       { "t": "Projets de construction", "d": "Créez des projets, saisissez les unités et gardez l'état des ventes à l'œil à tout moment." },
       { "t": "Landing pages", "d": "Une page de commercialisation dédiée pour chaque bien – sans logiciel supplémentaire, sans agence web." },
       { "t": "Portail vendeurs", "d": "Vos vendeurs consultent l'état d'avancement eux-mêmes à tout moment – moins de questions, moins d'e-mails de suivi pour vous." }
@@ -61,7 +61,7 @@
     "h2": "Conçu pour votre travail",
     "items": [
       { "role": "Commercialisateur", "text": "Commercialiser, piloter des projets, tenir les vendeurs informés – sans changer sans cesse de logiciel.", "alt": "Illustration du bâtiment d'un projet de construction neuve avec la mention « Encore 3 appartements libres sur 12 »" },
-      { "role": "Évaluateur", "text": "Des estimations traçables avec un dossier professionnel. Créées rapidement, exportées proprement. Valeur réelle avec dépréciation par éléments de construction, valeur de rendement et valeur résiduelle – pondérées en pourcentage, calculées de manière traçable, sans approximation.", "alt": "Page d'expertise « Calcul de la valeur vénale » avec valeur réelle et valeur de rendement et leur pondération, valeur intermédiaire pondérée et valeur vénale retenue de CHF 1'240'000" },
+      { "role": "Évaluateur", "text": "Valeur réelle avec dépréciation par éléments de construction (y compris pour plusieurs bâtiments), valeur de rendement et valeur résiduelle – pondérées en pourcentage, calculées de manière traçable plutôt qu'estimées. Avec classes de situation SIREA, droit de superficie, droit d'habitation et usufruit, données de localisation de sources fédérales, modules de texte réutilisables ainsi que gestion des versions et validation de clôture. Livré en rapport d'expertise PDF à votre image.", "alt": "Page d'expertise « Calcul de la valeur vénale » avec valeur réelle et valeur de rendement et leur pondération, valeur intermédiaire pondérée et valeur vénale retenue de CHF 1'240'000" },
       { "role": "Spécialiste", "text": "Vous faites les deux ? Avec Valanto, vous avez tout sur une plateforme continue – avec tous les modules.", "alt": "Page de garde d'une documentation de vente Valanto avec photo de l'objet, titre, l'adresse Seestrasse 14, 8703 Erlenbach ZH et prix de vente de CHF 1'240'000", "alt2": "Extrait d'un exposé public avec adresse, titre, zone à bâtir, type d'objet, état et prix de vente de CHF 1'240'000" }
     ]
   },
@@ -76,7 +76,7 @@
       },
       {
         "t": "Exemple",
-        "d": "3 personnes : 1 × poste gratuit, plus 1 × Commercialisateur et 1 × Évaluateur = CHF 160.– par mois, HT. Grâce au plafond, cinq évaluateurs sur un même site paient seulement CHF 300.– (au lieu de CHF 450.–). Les postes peuvent être ajoutés ou retirés à tout moment."
+        "d": "3 personnes : 1 × poste gratuit, plus 1 × Commercialisateur et 1 × Évaluateur = CHF 160.– par mois, HT. Dès le premier poste payant, les limites du cadre gratuit disparaissent pour tout le compte tandis que le premier poste reste gratuit à vie. Grâce au plafond, cinq évaluateurs sur un même site paient seulement CHF 300.– (au lieu de CHF 450.–). Les postes peuvent être ajoutés ou retirés à tout moment."
       }
     ],
     "plans": [
@@ -92,7 +92,7 @@
         "price": "CHF 90.–",
         "per": "par utilisateur / mois",
         "cap": "max. CHF 300.– par site de bureau",
-        "features": ["Estimations selon valeur réelle, valeur de rendement et valeur résiduelle", "Données de base des biens", "Dossier d'expertise en PDF"]
+        "features": ["Valeur réelle, de rendement & résiduelle (droit de superficie, d'habitation, classes de situation)", "Données de localisation fédérales & modules de texte", "Dossier d'expertise PDF avec votre logo & logos d'associations", "Estimations et exports PDF illimités – sans frais par expertise"]
       },
       {
         "name": "Spécialiste",
@@ -114,7 +114,7 @@
   "faq": {
     "h2": "Questions et réponses",
     "items": [
-      { "q": "Quelles méthodes d'évaluation Valanto propose-t-il ?", "a": "Valeur réelle avec dépréciation par éléments de construction, valeur de rendement et valeur résiduelle. Vous choisissez les méthodes pour chaque estimation et les pondérez en pourcentage. Une méthode DCF est préparée et fait l'objet d'un examen technique. Il n'existe pas de méthode comparative." },
+      { "q": "Quelles méthodes d'évaluation Valanto propose-t-il ?", "a": "Valeur réelle avec dépréciation par éléments de construction (y compris pour plusieurs bâtiments sur une parcelle), valeur de rendement et valeur résiduelle – incluant classes de situation SIREA, droit de superficie, droit d'habitation, usufruit, utilisation temporaire et données de localisation de sources fédérales. Vous choisissez les méthodes pour chaque estimation et les pondérez en pourcentage. Une méthode DCF est préparée et fait l'objet d'un examen technique. Il n'existe pas de méthode comparative." },
       { "q": "D'où vient la valeur vénale ?", "a": "De vos saisies : la moyenne pondérée des méthodes choisies, déduction faite du retard d'entretien et du droit d'habitation, modifiable à la main à tout moment. Pas de modèles de prix externes, pas d'estimations hédonistes, pas d'IA dans la valeur. Calculée de manière traçable, sans approximation." },
       { "q": "Que puis-je exporter ?", "a": "Le rapport d'expertise en PDF (archivé à la clôture), le dossier de vente en PDF, l'exposé sous forme de page publique avec une version dossier, les contacts et les factures en CSV. Il n'y a pas d'export Word." },
       { "q": "Puis-je importer des données existantes ?", "a": "Les contacts en CSV, avec un modèle. Les demandes provenant de votre site web arrivent directement dans Valanto via une interface. Sur demande, nous reprenons pour vous les données d'un ancien système. Un import depuis le Registre fédéral des bâtiments et des logements (RegBL) est prévu." },

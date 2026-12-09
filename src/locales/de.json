@@ -49,7 +49,7 @@
     "intro": "Statt drei Programmen und doppelter Datenpflege: Mit Valanto arbeiten Sie durchgehend an einem Ort – von der ersten Bewertung bis zur fertigen Vermarktung.",
     "items": [
       { "t": "Liegenschaften erfassen", "d": "Alle Ihre Objekte an einem Ort – jedes mit vollständigem Dossier. Sie finden alles wieder, wenn Sie es brauchen." },
-      { "t": "Bewertungen mit Dossier", "d": "Erstellen Sie nachvollziehbare Bewertungen und geben Sie sie als sauberes Dossier aus – bereit für Ihre Kunden." },
+      { "t": "Bewertungen mit Dossier", "d": "Realwert mit Bauteil-Altersentwertung (auch für mehrere Gebäude), Ertragswert und Residualwert – inklusive Baurecht, Wohnrecht, Bundes-Standortdaten und fertigem PDF-Gutachten." },
       { "t": "Neubauprojekte", "d": "Legen Sie Projekte an, erfassen Sie Einheiten und behalten Sie den Verkaufsstand jederzeit im Blick." },
       { "t": "Landingpages", "d": "Für jedes Objekt eine eigene Vermarktungsseite – ohne zusätzliches Programm, ohne Webagentur." },
       { "t": "Verkäufer-Portal", "d": "Ihre Verkäufer sehen den Stand jederzeit selbst – weniger Rückfragen, weniger Status-Mails für Sie." }
@@ -61,7 +61,7 @@
     "h2": "Gemacht für Ihre Arbeit",
     "items": [
       { "role": "Vermarkter", "text": "Vermarkten, Projekte steuern, Verkäufer auf dem Laufenden halten – ohne ständig das Programm zu wechseln.", "alt": "Gebäude-Illustration eines Neubauprojekts mit dem Hinweis «Noch 3 von 12 Wohnungen frei»" },
-      { "role": "Bewerter", "text": "Nachvollziehbare Bewertungen mit professionellem Dossier. Schnell erstellt, sauber exportiert. Realwert mit Altersentwertung nach Bauteilen, Ertragswert und Residualwert – gewichtet in Prozent, nachvollziehbar gerechnet, nicht geschätzt.", "alt": "Gutachten-Seite «Berechnung Verkehrswert» mit Realwert und Ertragswert samt Gewichtung, gewichtetem Zwischenwert und verwendetem Verkehrswert von CHF 1'240'000" },
+      { "role": "Bewerter", "text": "Realwert mit Bauteil-Altersentwertung (auch bei mehreren Gebäuden), Ertragswert und Residualwert – gewichtet in Prozent, nachvollziehbar gerechnet statt geschätzt. Mit SIREA-Lageklassen, Baurecht, Wohnrecht und Nutzniessung, Standortdaten aus Bundesquellen, eigenen Textbausteinen sowie Versionierung und Abschluss-Freigabe. Als fertiges PDF-Gutachten in Ihrem Auftritt.", "alt": "Gutachten-Seite «Berechnung Verkehrswert» mit Realwert und Ertragswert samt Gewichtung, gewichtetem Zwischenwert und verwendetem Verkehrswert von CHF 1'240'000" },
       { "role": "Spezialist", "text": "Sie machen beides? Dann haben Sie mit Valanto alles in einer durchgängigen Plattform – mit allen Modulen.", "alt": "Deckblatt einer Verkaufsdokumentation aus Valanto mit Objektfoto, Titel, Adresse Seestrasse 14, 8703 Erlenbach ZH und Verkaufspreis CHF 1'240'000", "alt2": "Ausschnitt eines öffentlichen Exposés mit Adresse, Titel, Bauzone, Objektart, Zustand und Verkaufspreis CHF 1'240'000" }
     ]
   },
@@ -76,7 +76,7 @@
       },
       {
         "t": "Beispiel",
-        "d": "3 Personen: 1 × Gratis-Sitzplatz, dazu 1 × Vermarkter und 1 × Bewerter = CHF 160.– pro Monat, exkl. MwSt. Dank der Obergrenze zahlen fünf Bewerter an einem Standort nur CHF 300.– (statt CHF 450.–). Sitzplätze lassen sich jederzeit hinzufügen oder entfernen."
+        "d": "3 Personen: 1 × Gratis-Sitzplatz, dazu 1 × Vermarkter und 1 × Bewerter = CHF 160.– pro Monat, exkl. MwSt. Ab dem ersten bezahlten Sitzplatz entfallen die Gratis-Limits für das ganze Konto, der erste Sitzplatz bleibt dauerhaft gratis. Dank der Obergrenze zahlen fünf Bewerter an einem Standort nur CHF 300.– (statt CHF 450.–). Sitzplätze lassen sich jederzeit hinzufügen oder entfernen."
       }
     ],
     "plans": [
@@ -92,7 +92,7 @@
         "price": "CHF 90.–",
         "per": "pro Benutzer / Mt.",
         "cap": "max. CHF 300.– pro Bürostandort",
-        "features": ["Bewertungen nach Realwert, Ertragswert und Residualwert", "Liegenschaften-Grunddaten", "Gutachten-Dossier als PDF"]
+        "features": ["Realwert, Ertragswert & Residualwert (inkl. Baurecht, Wohnrecht, Lageklassen)", "Standortdaten aus Bundesquellen & eigene Textbausteine", "Gutachten-Dossier als PDF mit eigenem Logo & Verbandslogos", "Unlimitierte Bewertungen & PDF-Exporte – keine Gebühr pro Gutachten"]
       },
       {
         "name": "Spezialist",
@@ -114,7 +114,7 @@
   "faq": {
     "h2": "Fragen und Antworten",
     "items": [
-      { "q": "Welche Bewertungsmethoden bietet Valanto?", "a": "Realwert mit Altersentwertung nach Bauteilen, Ertragswert und Residualwert. Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent. Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht." },
+      { "q": "Welche Bewertungsmethoden bietet Valanto?", "a": "Realwert mit Altersentwertung nach Bauteilen (auch für mehrere Gebäude auf einer Parzelle), Ertragswert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, temporärer Nutzung und Standortdaten aus Bundesquellen. Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent. Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht." },
       { "q": "Woher kommt der Verkehrswert?", "a": "Aus Ihren Eingaben: der gewichtete Mittelwert der gewählten Methoden, abzüglich Reparaturstau und Wohnrecht, jederzeit von Hand übersteuerbar. Keine externen Preismodelle, keine hedonischen Schätzungen, keine KI im Wert. Nachvollziehbar gerechnet, nicht geschätzt." },
       { "q": "Was kann ich exportieren?", "a": "Das Gutachten als PDF (beim Abschluss archiviert), das Verkaufsdossier als PDF, das Exposé als öffentliche Seite mit Dossier-Fassung, Kontakte und Rechnungen als CSV. Word-Export gibt es nicht." },
       { "q": "Kann ich bestehende Daten importieren?", "a": "Kontakte als CSV mit Vorlage. Anfragen von Ihrer Website kommen über eine Schnittstelle direkt in Valanto. Altdaten aus einem früheren System übernehmen wir auf Anfrage für Sie. Ein Import aus dem Gebäuderegister (GWR) ist geplant." },

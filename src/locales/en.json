@@ -49,7 +49,7 @@
     "intro": "Instead of three programs and duplicate data entry: with Valanto you work end to end in one place – from the first valuation to finished marketing.",
     "items": [
       { "t": "Capture properties", "d": "All your properties in one place – each with a complete dossier. You'll find everything again when you need it." },
-      { "t": "Valuations with dossier", "d": "Create traceable valuations and export them as a clean dossier – ready for your clients." },
+      { "t": "Valuations with dossier", "d": "Real value with component-level age depreciation (including multiple buildings), income value and residual value – with building rights, right of residence, federal location data and a finished PDF appraisal." },
       { "t": "New-build projects", "d": "Set up projects, capture units and keep an eye on the sales status at any time." },
       { "t": "Landing pages", "d": "A dedicated marketing page for every property – no extra software, no web agency needed." },
       { "t": "Seller portal", "d": "Your sellers can check the status themselves at any time – fewer questions, fewer status emails for you." }
@@ -61,7 +61,7 @@
     "h2": "Built for your work",
     "items": [
       { "role": "Marketer", "text": "Market, steer projects, keep sellers up to date – without constantly switching programs.", "alt": "Building illustration of a new-build project with the note “3 of 12 flats still available”" },
-      { "role": "Valuer", "text": "Traceable valuations with a professional dossier. Quickly created, cleanly exported. Real value with age depreciation by building component, income value and residual value – weighted in percent, transparently calculated, not estimated.", "alt": "Valuation report page “Market value calculation” with real value and income value and their weighting, weighted interim value and applied market value of CHF 1'240'000" },
+      { "role": "Valuer", "text": "Real value with component-level age depreciation (including multiple buildings), income value and residual value – weighted in percent, transparently calculated rather than estimated. Includes SIREA location classes, building rights, right of residence and usufruct, federal location data, reusable text blocks as well as versioning and completion approval. Delivered as a finished PDF appraisal in your branding.", "alt": "Valuation report page “Market value calculation” with real value and income value and their weighting, weighted interim value and applied market value of CHF 1'240'000" },
       { "role": "Specialist", "text": "You do both? Then with Valanto you have everything on one continuous platform – with all modules.", "alt": "Cover page of a Valanto sales brochure with property photo, title, the address Seestrasse 14, 8703 Erlenbach ZH and the asking price of CHF 1'240'000", "alt2": "Detail of a public exposé with address, title, building zone, property type, condition and the asking price of CHF 1'240'000" }
     ]
   },
@@ -76,7 +76,7 @@
       },
       {
         "t": "Example",
-        "d": "3 people: 1 × free seat, plus 1 × Marketer and 1 × Valuer = CHF 160.– per month, excl. VAT. Thanks to the cap, five valuers at one location pay only CHF 300.– (instead of CHF 450.–). Seats can be added or removed at any time."
+        "d": "3 people: 1 × free seat, plus 1 × Marketer and 1 × Valuer = CHF 160.– per month, excl. VAT. From the first paid seat, the free-tier limits are lifted for the whole account while the first seat stays free forever. Thanks to the cap, five valuers at one location pay only CHF 300.– (instead of CHF 450.–). Seats can be added or removed at any time."
       }
     ],
     "plans": [
@@ -92,7 +92,7 @@
         "price": "CHF 90.–",
         "per": "per user / mo.",
         "cap": "max. CHF 300.– per office location",
-        "features": ["Valuations using real value, income value and residual value", "Property base data", "Appraisal dossier as PDF"]
+        "features": ["Real, income & residual value (incl. building rights, right of residence, location classes)", "Federal location data & reusable text blocks", "Appraisal dossier as PDF with your logo & association logos", "Unlimited valuations & PDF exports – no fee per appraisal"]
       },
       {
         "name": "Specialist",
@@ -114,7 +114,7 @@
   "faq": {
     "h2": "Questions and answers",
     "items": [
-      { "q": "Which valuation methods does Valanto offer?", "a": "Real value with age depreciation by building component, income value and residual value. You choose the methods for each valuation and weight them in percent. A DCF method has been prepared and is under professional review. There is no sales comparison method." },
+      { "q": "Which valuation methods does Valanto offer?", "a": "Real value with age depreciation by building component (including multiple buildings on one plot), income value and residual value – including SIREA location classes, building rights, right of residence, usufruct, temporary use and location data from federal sources. You choose the methods for each valuation and weight them in percent. A DCF method has been prepared and is under professional review. There is no sales comparison method." },
       { "q": "Where does the market value come from?", "a": "From your inputs: the weighted average of the chosen methods, less deferred maintenance and right of residence, and you can override it manually at any time. No external pricing models, no hedonic estimates, no AI in the value. Transparently calculated, not estimated." },
       { "q": "What can I export?", "a": "The appraisal report as PDF (archived on completion), the sales dossier as PDF, the exposé as a public page with a dossier version, contacts and invoices as CSV. There is no Word export." },
       { "q": "Can I import existing data?", "a": "Contacts as CSV, using a template. Enquiries from your website arrive directly in Valanto via an interface. On request, we transfer legacy data from a previous system for you. An import from the Federal Register of Buildings and Dwellings (GWR) is planned." },
