@@ -100,10 +100,11 @@ export const softwareApplication = {
   publisher: { '@id': organization['@id'] },
   offers: [
     plan(
-      'Gratis-Sitzplatz',
+      'Testzugang',
       0,
-      'Ein Gratis-Sitzplatz pro Firma mit je einer Liegenschaft, einer Bewertung und ' +
-        'einem Neubauprojekt – ohne Zeitlimit, ohne Kreditkarte.',
+      'Einmaliger Testzugang pro Firma: unverbindlich testen mit je einer Liegenschaft, ' +
+        'einer Bewertung und einem Neubauprojekt, ohne Kreditkarte. Für produktives Arbeiten ' +
+        'braucht jeder aktive Sitzplatz ein bezahltes Paket.',
     ),
     plan(
       'Vermarkter',

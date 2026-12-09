@@ -15,7 +15,7 @@
   },
   "meta": {
     "title": "Valanto – Real Estate Software Switzerland: value and market",
-    "description": "Value and market in one tool – for marketers (brokers) and valuers. Built and hosted in Switzerland. Free seat to try it out."
+    "description": "Value and market in one tool – for marketers (brokers) and valuers. Built and hosted in Switzerland. Try it without obligation, no credit card needed."
   },
   "nav": {
     "features": "Features",
@@ -26,16 +26,16 @@
     "knowledge": "Knowledge",
     "about": "About",
     "login": "Login",
-    "try": "Create free account",
+    "try": "Try for free",
     "menu": "Menu"
   },
   "hero": {
     "h1": "Value and market – finally in one tool.",
     "lead": "Properties, valuations and marketing in one workflow – instead of Excel, Word templates and isolated tools.",
-    "cta1": "Create free account",
+    "cta1": "Try for free",
     "cta2": "See examples",
     "coverAlt": "Cover page of a Valanto market value appraisal with property photo, the address Seestrasse 14, 8703 Erlenbach ZH and the assessed market value of CHF 1'240'000",
-    "trust": "No credit card · Free seat to try it out · Swiss FADP compliant"
+    "trust": "No credit card · Try without obligation · Swiss FADP compliant"
   },
   "video": {
     "h2": "How Valanto works",
@@ -68,16 +68,16 @@
   },
   "pricing": {
     "h2": "A plan for your role",
-    "intro": "Price per user, per month, capped per office location and plan – cancel any month. To try it out, every company gets one free seat with one property, one valuation and one new-build project – no time limit.",
+    "intro": "Price per user, per month, capped per office location and plan – cancel any month. To try it out, every company gets a one-time trial access with one property, one valuation and one new-build project.",
     "note": "All prices excl. VAT · One office location equals one account. · All plans compliant with the Swiss FADP (revDSG), hosted in Switzerland. · Multiple locations, branch networks and other models: flat-rate solution on request.",
     "boxes": [
       {
         "t": "One account per company, one plan per user",
-        "d": "You set up the company and invite your employees one by one. Plans may be mixed – two marketers and one valuer are not a special case."
+        "d": "You set up your company and test without obligation with one property, one valuation and one new-build project. As soon as you need more, assign yourself and your staff the right plan. Plans may be mixed – marketers, valuers and specialists can be combined freely."
       },
       {
         "t": "Example",
-        "d": "3 people: 1 × free seat, plus 1 × Marketer and 1 × Valuer = CHF 160.– per month, excl. VAT. From the first paid seat, the free-tier limits are lifted for the whole account while the first seat stays free forever. Thanks to the cap, five valuers at one location pay only CHF 300.– (instead of CHF 450.–). Seats can be added or removed at any time."
+        "d": "2 people: 1 × Marketer (CHF 70.–) and 1 × Valuer (CHF 90.–) = CHF 160.– per month, excl. VAT. The cap applies per plan and location (Marketer max. CHF 200.–, Valuer max. CHF 300.–, Specialist max. CHF 450.–). So 4 valuers and 3 marketers at the same location pay only CHF 500.– (CHF 300.– + CHF 200.–) instead of CHF 570.–. Seats can be added or removed at any time."
       }
     ],
     "plans": [
@@ -127,7 +127,7 @@
   },
   "cta": {
     "h2": "Try it out at your own pace.",
-    "text": "Your free account starts with sample data to look around and has room for one property, one valuation with dossier and one new-build project of your own – no time limit. No credit card, no notice period."
+    "text": "Your trial access starts with sample data to look around and has room for one property, one valuation with dossier and one new-build project of your own. No credit card, no notice period."
   },
   "footer": {
     "claim": "Value and market – in one tool.",
