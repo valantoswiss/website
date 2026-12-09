@@ -1717,8 +1717,10 @@ button:focus-visible,
   color: var(--text);
   text-wrap: pretty;
 }
+/* em statt ch: Archivos «0» ist breit, 68ch ergaben rund 86 Zeichen pro
+   Zeile. 33em sind bei 17 px rund 70 Zeichen Fliesstext. */
 .article p {
-  max-width: 68ch;
+  max-width: 33em;
   margin-bottom: 16px;
 }
 .article strong {
@@ -1733,7 +1735,7 @@ button:focus-visible,
   margin-bottom: 24px;
 }
 .article .article__summary {
-  max-width: none;
+  max-width: 37em;
   background: var(--panel);
   border-left: 3px solid var(--teal);
   padding: calc(20px + var(--g) * 0.5) calc(24px + var(--g) * 0.6);
@@ -1762,6 +1764,7 @@ button:focus-visible,
 /* Formeln: hervorgehoben, aber als Fliesstext – die Zeichen ÷ und × lesen
    sich in Archivo sauber, eine Formelschrift braucht es nicht. */
 .article__formulas {
+  max-width: 37em;
   background: var(--panel);
   border-left: 3px solid var(--teal);
   padding: calc(18px + var(--g) * 0.5) calc(24px + var(--g) * 0.6);
@@ -1788,6 +1791,7 @@ button:focus-visible,
   /* Scroll-Schatten: zeigt auf dem Handy, dass seitlich noch Spalten folgen.
      Die Papier-Verläufe («local») wandern mit dem Inhalt und decken den
      Schatten («scroll») ab, sobald der Rand erreicht ist. */
+  /* rgba(250, 247, 242, 0) ist --bg transparent – bei Änderung von --bg nachziehen. */
   background:
     linear-gradient(to right, var(--bg) 30%, rgba(250, 247, 242, 0)) left center / 40px 100% no-repeat local,
     linear-gradient(to left, var(--bg) 30%, rgba(250, 247, 242, 0)) right center / 40px 100% no-repeat local,
@@ -1880,7 +1884,9 @@ button:focus-visible,
 
 .article__points {
   list-style: none;
-  max-width: 68ch;
+}
+.article .article__points li {
+  max-width: 33em;
 }
 .article__points li {
   position: relative;
@@ -1955,7 +1961,7 @@ button:focus-visible,
 .knowledge__card-lead {
   font-size: calc(16px + var(--g) * 0.3);
   line-height: 1.65;
-  max-width: 68ch;
+  max-width: 33em;
 }
 .knowledge__card-more {
   display: inline-flex;

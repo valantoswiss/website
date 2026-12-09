@@ -24,8 +24,9 @@ export default function Wissen() {
 
         <ul className="knowledge__list">
           <li>
-            <a className="knowledge__card" href={PATH} lang="de">
-              <span className="knowledge__card-title">{article.title}</span>
+            {/* Linkname = Titel, sonst liest der Screenreader den ganzen Lead vor. */}
+            <a className="knowledge__card" href={PATH} lang="de" aria-labelledby="wissen-karte-titel">
+              <span className="knowledge__card-title" id="wissen-karte-titel">{article.title}</span>
               <span className="knowledge__card-stand">{article.stand}</span>
               <span className="knowledge__card-lead">{article.lead}</span>
               <span className="knowledge__card-more" lang={i18n.language}>

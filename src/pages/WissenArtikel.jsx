@@ -83,7 +83,7 @@ export default function WissenArtikel() {
 
             <h3 id="tabelle-richtwerte">{b.tableTitle}</h3>
             <TableWrap labelId="tabelle-richtwerte">
-              <table className="article__tbl article__tbl--values">
+              <table className="article__tbl article__tbl--values" aria-labelledby="tabelle-richtwerte">
                 <thead>
                   <tr>
                     {b.tableHead.map((h, i) => (
@@ -118,7 +118,7 @@ export default function WissenArtikel() {
             <p>{r.intro}</p>
             <h3 id="tabelle-beispiel">{r.tableTitle}</h3>
             <TableWrap labelId="tabelle-beispiel">
-              <table className="article__tbl article__tbl--example">
+              <table className="article__tbl article__tbl--example" aria-labelledby="tabelle-beispiel">
                 <thead>
                   <tr>
                     {r.tableHead.map((h, i) => (
