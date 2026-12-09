@@ -68,12 +68,12 @@
   },
   "pricing": {
     "h2": "Ein Paket für Ihre Rolle",
-    "intro": "Preis pro Benutzer und Monat, mit Obergrenze pro Bürostandort und Paket – monatlich kündbar. Zum Testen erhält jede Firma einen einmaligen Testzugang mit je einer Liegenschaft, einer Bewertung und einem Projekt.",
+    "intro": "Preis pro Benutzer und Monat, mit Obergrenze pro Bürostandort und Paket – monatlich kündbar. Zum Testen erhält jede Firma einen einmaligen Testzugang mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt.",
     "note": "Alle Preise exkl. MwSt. · Ein Bürostandort entspricht einem Konto. · Alle Pakete datenschutzkonform nach revDSG, gehostet in der Schweiz. · Mehrere Standorte, Filialnetze und andere Modelle: Pauschallösung auf Anfrage.",
     "boxes": [
       {
         "t": "Ein Konto pro Firma, ein Paket pro Benutzer",
-        "d": "Sie legen die Firma an und testen unverbindlich mit je einer Liegenschaft, einer Bewertung und einem Projekt. Sobald Sie mehr benötigen, weisen Sie sich und Ihren Mitarbeitenden das passende Paket zu. Pakete dürfen gemischt sein – Vermarkter, Bewerter und Spezialisten lassen sich frei kombinieren."
+        "d": "Sie legen die Firma an und testen unverbindlich mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt. Sobald Sie mehr benötigen, weisen Sie sich und Ihren Mitarbeitenden das passende Paket zu. Pakete dürfen gemischt sein – Vermarkter, Bewerter und Spezialisten lassen sich frei kombinieren."
       },
       {
         "t": "Beispiel",
@@ -127,7 +127,7 @@
   },
   "cta": {
     "h2": "Probieren Sie es in Ruhe aus.",
-    "text": "Ihr Testzugang startet mit Beispieldaten zum Reinschauen und hat Platz für je eine eigene Liegenschaft, Bewertung mit Dossier und ein Projekt. Keine Kreditkarte, keine Kündigungsfrist."
+    "text": "Ihr Testzugang startet mit Beispieldaten zum Reinschauen und hat Platz für je eine eigene Liegenschaft, Bewertung mit Dossier und ein Neubauprojekt. Keine Kreditkarte, keine Kündigungsfrist."
   },
   "footer": {
     "claim": "Bewerten und vermarkten – in einem Werkzeug.",

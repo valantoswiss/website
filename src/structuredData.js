@@ -103,7 +103,7 @@ export const softwareApplication = {
       'Testzugang',
       0,
       'Einmaliger Testzugang pro Firma: unverbindlich testen mit je einer Liegenschaft, ' +
-        'einer Bewertung und einem Projekt, ohne Kreditkarte. Für produktives Arbeiten ' +
+        'einer Bewertung und einem Neubauprojekt, ohne Kreditkarte. Für produktives Arbeiten ' +
         'braucht jeder aktive Sitzplatz ein bezahltes Paket.',
     ),
     plan(
