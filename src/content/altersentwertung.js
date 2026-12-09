@@ -95,7 +95,7 @@ export const article = {
     ],
     afterTable: [
       'Die Werte sind Richtwerte aus der Bewertungspraxis, keine Norm. Bei einem Gebäude mit besonders hochwertiger Hülle oder einfacher Installation passt man Anteile und Lebensdauern an – wichtig ist, dass die Anteile jeder Ebene zusammen 100 % ergeben und die Anpassung im Gutachten begründet ist.',
-      'Innerhalb eines Bauteils können die Lebensdauern stark streuen: Küchengeräte halten oft nur 10 bis 15 Jahre, das Küchenmobiliar 20 bis 30. Malerarbeiten sind nach rund 8 bis 10 Jahren fällig, Plattenbeläge halten deutlich länger. Wer solche Unterschiede abbilden will, teilt das Bauteil auf.',
+      'Innerhalb eines Bauteils können die Lebensdauern stark streuen: Küchengeräte halten oft nur 10 bis 15 Jahre, das Küchenmobiliar 20 bis 30. Malerarbeiten sind nach rund 8 Jahren fällig. Wer solche Unterschiede abbilden will, teilt das Bauteil auf.',
     ],
   },
 
