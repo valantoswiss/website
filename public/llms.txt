@@ -25,7 +25,7 @@ Preis pro Benutzer und Monat, exkl. MwSt., mit Obergrenze pro Bürostandort und 
 
 - Testzugang: CHF 0 – einmalig pro Firma, unverbindlich testen mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt, ohne Kreditkarte. Sobald produktiv gearbeitet wird, braucht jeder aktive Sitzplatz ein bezahltes Paket (Vermarkter, Bewerter oder Spezialist).
 - Vermarkter: CHF 70 pro Benutzer und Monat, max. CHF 200 pro Bürostandort – Liegenschaften und Dossier, Neubauprojekte, Landingpages, Verkäufer-Portal.
-- Bewerter: CHF 90 pro Benutzer und Monat, max. CHF 300 pro Bürostandort – unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert (inkl. Baurecht, Wohnrecht, SIREA-Lageklassen, Bundes-Standortdaten und Textbausteinen), unlimitierte Gutachten-Dossiers als PDF mit eigenem Logo und Verbandslogos (keine Gebühr pro Gutachten).
+- Bewerter: CHF 90 pro Benutzer und Monat, max. CHF 300 pro Bürostandort – unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, SIREA-Lageklassen, Bundes-Standortdaten und Textbausteinen), unlimitierte Gutachten-Dossiers als PDF mit eigenem Logo und Verbandslogos (keine Gebühr pro Gutachten).
 - Spezialist: CHF 140 pro Benutzer und Monat, max. CHF 450 pro Bürostandort – alles aus Vermarkter plus Bewertungen mit Dossier.
 
 ## Fragen und Antworten
@@ -36,7 +36,7 @@ Realwert mit Altersentwertung nach Bauteilen (auch für mehrere Gebäude auf ein
 
 ### Woher kommt der Verkehrswert?
 
-Aus Ihren Eingaben: der gewichtete Mittelwert der gewählten Methoden, abzüglich Reparaturstau und Wohnrecht, jederzeit von Hand übersteuerbar. Keine externen Preismodelle, keine hedonischen Schätzungen, keine KI im Wert. Nachvollziehbar gerechnet, nicht geschätzt.
+Aus Ihren Eingaben: der gewichtete Mittelwert der gewählten Methoden, abzüglich Reparaturstau, Wohnrecht und Nutzniessung, jederzeit von Hand übersteuerbar. Keine externen Preismodelle, keine hedonischen Schätzungen, keine KI im Wert. Nachvollziehbar gerechnet, nicht geschätzt.
 
 ### Was kann ich exportieren?
 
