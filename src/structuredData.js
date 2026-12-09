@@ -115,7 +115,7 @@ export const softwareApplication = {
     plan(
       'Bewerter',
       90,
-      'Unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert (inkl. Baurecht, Wohnrecht, ' +
+      'Unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, ' +
         'SIREA-Lageklassen, Bundes-Standortdaten und Textbausteinen), unlimitierte Gutachten-Dossiers als PDF ' +
         '(keine Gebühr pro Gutachten). Max. CHF 300 pro Bürostandort und Monat.',
     ),

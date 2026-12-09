@@ -50,7 +50,7 @@
     "intro": "Statt drei Programmen und doppelter Datenpflege: Mit Valanto arbeiten Sie durchgehend an einem Ort – von der ersten Bewertung bis zur fertigen Vermarktung.",
     "items": [
       { "t": "Liegenschaften erfassen", "d": "Alle Ihre Objekte an einem Ort – jedes mit vollständigem Dossier. Sie finden alles wieder, wenn Sie es brauchen." },
-      { "t": "Bewertungen mit Dossier", "d": "Realwert mit Bauteil-Altersentwertung (auch für mehrere Gebäude), Ertragswert und Residualwert – inklusive Baurecht, Wohnrecht, Bundes-Standortdaten und fertigem PDF-Gutachten." },
+      { "t": "Bewertungen mit Dossier", "d": "Realwert mit Bauteil-Altersentwertung (auch für mehrere Gebäude), Ertragswert und Residualwert – inklusive Baurecht, Wohnrecht, Nutzniessung, Bundes-Standortdaten und fertigem PDF-Gutachten." },
       { "t": "Neubauprojekte", "d": "Legen Sie Projekte an, erfassen Sie Einheiten und behalten Sie den Verkaufsstand jederzeit im Blick." },
       { "t": "Landingpages", "d": "Für jedes Objekt eine eigene Vermarktungsseite – ohne zusätzliches Programm, ohne Webagentur." },
       { "t": "Verkäufer-Portal", "d": "Ihre Verkäufer sehen den Stand jederzeit selbst – weniger Rückfragen, weniger Status-Mails für Sie." }
@@ -93,7 +93,7 @@
         "price": "CHF 90.–",
         "per": "pro Benutzer / Mt.",
         "cap": "max. CHF 300.– pro Bürostandort",
-        "features": ["Realwert, Ertragswert & Residualwert (inkl. Baurecht, Wohnrecht, Lageklassen)", "Standortdaten aus Bundesquellen & eigene Textbausteine", "Gutachten-Dossier als PDF mit eigenem Logo & Verbandslogos", "Unlimitierte Bewertungen & PDF-Exporte – keine Gebühr pro Gutachten"]
+        "features": ["Realwert, Ertragswert & Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, Lageklassen)", "Standortdaten aus Bundesquellen & eigene Textbausteine", "Gutachten-Dossier als PDF mit eigenem Logo & Verbandslogos", "Unlimitierte Bewertungen & PDF-Exporte – keine Gebühr pro Gutachten"]
       },
       {
         "name": "Spezialist",
@@ -116,7 +116,7 @@
     "h2": "Fragen und Antworten",
     "items": [
       { "q": "Welche Bewertungsmethoden bietet Valanto?", "a": "Realwert mit Altersentwertung nach Bauteilen (auch für mehrere Gebäude auf einer Parzelle), Ertragswert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, temporärer Nutzung und Standortdaten aus Bundesquellen. Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent. Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht." },
-      { "q": "Woher kommt der Verkehrswert?", "a": "Aus Ihren Eingaben: der gewichtete Mittelwert der gewählten Methoden, abzüglich Reparaturstau und Wohnrecht, jederzeit von Hand übersteuerbar. Keine externen Preismodelle, keine hedonischen Schätzungen, keine KI im Wert. Nachvollziehbar gerechnet, nicht geschätzt." },
+      { "q": "Woher kommt der Verkehrswert?", "a": "Aus Ihren Eingaben: der gewichtete Mittelwert der gewählten Methoden, abzüglich Reparaturstau, Wohnrecht und Nutzniessung, jederzeit von Hand übersteuerbar. Keine externen Preismodelle, keine hedonischen Schätzungen, keine KI im Wert. Nachvollziehbar gerechnet, nicht geschätzt." },
       { "q": "Was kann ich exportieren?", "a": "Das Gutachten als PDF (beim Abschluss archiviert), das Verkaufsdossier als PDF, das Exposé als öffentliche Seite mit Dossier-Fassung, Kontakte und Rechnungen als CSV. Word-Export gibt es nicht." },
       { "q": "Kann ich bestehende Daten importieren?", "a": "Kontakte als CSV mit Vorlage. Anfragen von Ihrer Website kommen über eine Schnittstelle direkt in Valanto. Altdaten aus einem früheren System übernehmen wir auf Anfrage für Sie. Ein Import aus dem Gebäuderegister (GWR) ist geplant." },
       { "q": "Erscheint mein Logo im Gutachten?", "a": "Ja. Logo und Akzentfarbe prägen Gutachten, Dossier, Exposé, Verkäufer-Portal, Rechnungen, Projektseite und Homepage-Widget. Dazu Kontaktfoto, Ansprechperson, Titel unter der Unterschrift und bis zu drei Verbandslogos im Dossier." },
