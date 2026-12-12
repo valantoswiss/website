@@ -441,6 +441,13 @@ button:focus-visible,
   /* so breit wie das Deckblatt */
   width: fit-content;
 }
+.hero__download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: calc(22px + var(--g) * 0.5);
+  font-size: 15px;
+}
 .hero__cover {
   position: static;
   height: calc(490px + var(--g) * 41);
