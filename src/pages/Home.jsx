@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useTranslation } from 'react-i18next'
-import { ChevronDown, House, Lock, Maximize2 } from 'lucide-react'
+import { ChevronDown, FileDown, House, Lock, Maximize2 } from 'lucide-react'
 import Seo from '../Seo.jsx'
 import ClosingCta from '../ClosingCta.jsx'
 import { APP_REGISTER_URL } from '../links.js'
@@ -67,6 +67,9 @@ function Lightbox({ src, alt, caption, onClose }) {
   )
 }
 
+/* Mustergutachten zum Hero-Deckblatt, ausgeliefert aus public/downloads/. */
+const SAMPLE_REPORT_URL = '/downloads/valanto-mustergutachten-erlenbach.pdf'
+
 function Hero() {
   const { t } = useTranslation()
   return (
@@ -100,6 +103,13 @@ function Hero() {
               fetchpriority="high"
             />
           </div>
+          {/* Das ganze Gutachten zum Deckblatt: PDF aus der App vom Beispielobjekt
+              Seestrasse 14, 8703 Erlenbach ZH (19.10.2026, Quelle
+              medien/valanto-screenshots/gutachten-seestrasse-14.pdf). Nur deutsch. */}
+          <a className="cta-textlink hero__download" href={SAMPLE_REPORT_URL} download>
+            <FileDown size={18} aria-hidden="true" />
+            {t('hero.coverDownload')}
+          </a>
         </div>
       </div>
     </section>
