@@ -14,11 +14,12 @@ export const APP_TERMS_URL = 'https://app.valanto.ch/agb'
    Verlinkt von der Startseite und von /software-immobilienbewertung/. */
 export const SAMPLE_REPORT_URL = '/downloads/valanto-mustergutachten-erlenbach.pdf'
 
-/* Schalter für alle Download-Links auf das Mustergutachten. Aus, bis Jürg
-   entschieden hat, ob das Musterobjekt Erlenbach bleibt oder auf Uster
-   wechselt (Dezember 2026). Das PDF bleibt in public/downloads/ liegen;
-   mit true erscheinen die Links wieder wie zuvor. */
-export const SHOW_SAMPLE_REPORT = false
+/* Schalter für alle Download-Links auf das Mustergutachten. Wieder an, seit
+   Jürg am 13.12.2026 bestätigt hat, dass das Musterobjekt Erlenbach bleibt.
+   Der Schalter bleibt als Notschalter: Mit false verschwinden die Links auf
+   der Startseite und auf /software-immobilienbewertung/; das PDF bleibt in
+   public/downloads/ liegen. */
+export const SHOW_SAMPLE_REPORT = true
 
 /* Kein Demo-Angebot mehr (Fabian 12.08.2026, nach Jürgs Nein zum Kalender
    vom 28.07.): Der Sekundär-CTA zeigt auf das Produktvideo (#video; die
