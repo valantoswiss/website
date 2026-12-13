@@ -1343,19 +1343,29 @@ button:focus-visible,
    RESPONSIVE
    ============================================================ */
 
-@media (max-width: 900px) {
-  .nav {
-    padding: 14px var(--pad-x);
-  }
+/* Hauptnavigation: Seit dem Eintrag «Immobilienbewertung» (12/2026) passen
+   die sieben Links erst ab rund 1100 px in eine Zeile – darunter übernimmt
+   das Burger-Menü, statt dass Einträge zweizeilig umbrechen. Der Button
+   «Kostenlos testen» bleibt bis 900 px daneben sichtbar. */
+@media (max-width: 1100px) {
   .nav__links {
-    display: none;
-  }
-  .nav__login,
-  .nav__try {
     display: none;
   }
   .burger {
     display: flex;
+  }
+}
+.nav__links a {
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .nav {
+    padding: 14px var(--pad-x);
+  }
+  .nav__login,
+  .nav__try {
+    display: none;
   }
   .hero .inner {
     grid-template-columns: 1fr;

@@ -348,7 +348,7 @@ function Audience() {
                   <h3 className="aud__role">{a.role}</h3>
                   <div className="aud__rule" />
                   <p className="aud__text">{a.text}</p>
-                  {/* Interner Link zur Bewertungs-Seite (SEO 12/2026, Text Entwurf). */}
+                  {/* Interner Link zur Bewertungs-Seite (SEO 12/2026, Text freigegeben 13.12.2026). */}
                   {a.more && (
                     <a className="cta-textlink aud__more" href={VALUATION_PATH}>
                       {a.more}

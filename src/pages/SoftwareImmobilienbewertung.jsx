@@ -5,8 +5,10 @@ import ClosingCta from '../ClosingCta.jsx'
 import { PATH as ARTICLE_PATH } from '../content/altersentwertung.js'
 import { SAMPLE_REPORT_URL } from '../links.js'
 import {
+  priceVars,
   softwareApplication,
   valuationBreadcrumb,
+  valuationFaqPage,
   valuationPage,
   VALUATION_PATH,
 } from '../structuredData.js'
@@ -14,15 +16,16 @@ import {
 /**
  * Landingpage «Software für Immobilienbewertung» (SEO, Dezember 2026).
  *
- * ENTWURF: Alle sichtbaren Texte (Locales, Schlüssel valuationPage) sind
- * Entwürfe und von Fabian freizugeben. Belegt sind sie aus der Website
- * (Startseite, FAQ, Preise) und der App (Hilfe resources/help/de/
- * 03-bewertung.md, SireaLageklassen.php, MicroLocationFinder.php,
- * config/oereb.php, Stand origin/main 13.12.2026).
+ * Texte (Locales, Schlüssel valuationPage) von Fabian am 13.12.2026 mit
+ * seinen Anpassungen freigegeben (PR #52). Noch ENTWURF sind die
+ * FAQ-Antworten und die Präzisierungen der Standortdaten-Liste; FR/EN sind
+ * Übersetzungs-Entwürfe. Belegt aus der Website und der App (Hilfe
+ * resources/help/de/03-bewertung.md und 05-team-und-pakete.md,
+ * LocationDataTopic.php, config/geodata.php, ParcelDataFinder.php,
+ * OerebExtractParser.php, MicroLocationFinder.php; origin/main 13.12.2026).
  *
- * Abgrenzung zu automatischen Schätzungen bewusst sachlich und ohne Namen.
- * Die Preise kommen aus pricing.plans, damit sie nicht auseinanderlaufen.
- * Layout und Klassen wie die Wissens-Artikel (Lesespalte, eckige Marken).
+ * Die Preise kommen aus pricing.plans (priceVars), damit sie nicht
+ * auseinanderlaufen. Layout und Klassen wie die Wissens-Artikel.
  */
 
 function Point({ term, text }) {
@@ -33,12 +36,15 @@ function Point({ term, text }) {
   )
 }
 
+function Paragraphs({ items }) {
+  return items.map((text) => <p key={text}>{text}</p>)
+}
+
 export default function SoftwareImmobilienbewertung() {
   const { t } = useTranslation()
   const p = (key, opts) => t(`valuationPage.${key}`, opts)
-  const plans = t('pricing.plans', { returnObjects: true })
-  // Reihenfolge wie auf der Startseite: Vermarkter, Bewerter, Spezialist.
-  const [, bewerter = {}, spezialist = {}] = plans
+  const list = (key, opts) => t(`valuationPage.${key}`, { ...opts, returnObjects: true })
+  const prices = priceVars(t('pricing.plans', { returnObjects: true }))
 
   return (
     <>
@@ -46,7 +52,7 @@ export default function SoftwareImmobilienbewertung() {
         title={p('metaTitle')}
         description={p('metaDescription')}
         path={VALUATION_PATH}
-        jsonLd={[valuationPage, valuationBreadcrumb, softwareApplication]}
+        jsonLd={[valuationPage, valuationBreadcrumb, softwareApplication, valuationFaqPage]}
       />
       <div className="article-page">
         <div className="article-page__inner">
@@ -56,18 +62,17 @@ export default function SoftwareImmobilienbewertung() {
             </header>
 
             <p className="article__lead">{p('lead')}</p>
+            <p>{p('lead2')}</p>
             <p className="article__summary">
               <strong>{p('summary.term')}</strong> {p('summary.text')}
             </p>
 
             <h2>{p('approach.h2')}</h2>
-            {p('approach.paragraphs', { returnObjects: true }).map((text) => (
-              <p key={text}>{text}</p>
-            ))}
+            <Paragraphs items={list('approach.paragraphs')} />
 
             <h2>{p('methods.h2')}</h2>
             <ul className="article__points">
-              {p('methods.items', { returnObjects: true }).map((item) => (
+              {list('methods.items').map((item) => (
                 <Point key={item.term} {...item} />
               ))}
             </ul>
@@ -78,16 +83,22 @@ export default function SoftwareImmobilienbewertung() {
             </p>
 
             <h2>{p('location.h2')}</h2>
-            {p('location.paragraphs', { returnObjects: true }).map((text) => (
-              <p key={text}>{text}</p>
-            ))}
+            <Paragraphs items={list('location.paragraphs')} />
 
             <h2>{p('federal.h2')}</h2>
-            <p>{p('federal.text')}</p>
+            <p>{p('federal.intro')}</p>
+            <p>{p('federal.listIntro')}</p>
+            <ul className="article__points">
+              {list('federal.items').map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p>{p('federal.outro')}</p>
 
             <h2>{p('report.h2')}</h2>
-            <p>{p('report.text')}</p>
-            {/* Derselbe Download wie beim Hero-Deckblatt; kein neues Musterobjekt. */}
+            <Paragraphs items={list('report.paragraphs')} />
+            {/* Derselbe Download wie beim Hero-Deckblatt; keine neuen
+                Vorschaubilder, solange das Musterobjekt offen ist. */}
             <p>
               <a className="cta-textlink article__download" href={SAMPLE_REPORT_URL} download>
                 <FileDown size={18} aria-hidden="true" />
@@ -96,22 +107,28 @@ export default function SoftwareImmobilienbewertung() {
             </p>
 
             <h2>{p('pricing.h2')}</h2>
-            <p>
-              {p('pricing.text', {
-                bewerter: bewerter.price,
-                bewerterCap: bewerter.cap,
-                spezialist: spezialist.price,
-                spezialistCap: spezialist.cap,
-              })}
-            </p>
-            <p>{p('pricing.trial')}</p>
+            <Paragraphs items={list('pricing.paragraphs', prices)} />
             <p>
               <a href="/#pricing">{p('pricing.link')}</a>
             </p>
+
+            <h2>{p('faq.h2')}</h2>
+            <div className="article__faq">
+              {list('faq.items', prices).map(({ q, a }) => (
+                <div key={q} className="article__faq-item">
+                  <h3>{q}</h3>
+                  <p>{a}</p>
+                </div>
+              ))}
+            </div>
           </article>
         </div>
       </div>
-      <ClosingCta />
+      <ClosingCta
+        title={p('closing.h2')}
+        paragraphs={list('closing.paragraphs')}
+        cta={p('closing.cta')}
+      />
     </>
   )
 }

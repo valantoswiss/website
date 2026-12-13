@@ -7,7 +7,7 @@ Betreiberin: Felsberg Consulting GmbH, Felsbergstrasse 2, 8625 Gossau ZH, Schwei
 ## Funktionen
 
 - Liegenschaften erfassen: alle Objekte mit vollständigem Dossier an einem Ort.
-- Bewertungen mit Dossier: nachvollziehbare Verkehrswert-Bewertungen nach Realwert (mit Altersentwertung nach Bauteilen, auch für mehrere Gebäude), Ertragswert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, Standortdaten aus Bundesquellen und Textbausteinen, ausgegeben als Gutachten-Dossier im PDF-Format.
+- Bewertungen mit Dossier: nachvollziehbare Verkehrswert-Bewertungen nach Realwert (mit Altersentwertung nach Bauteilen, auch für mehrere Gebäude), Ertragswert, Barwert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, Standortdaten aus Bundesquellen und Textbausteinen, ausgegeben als Gutachten-Dossier im PDF-Format.
 - Neubauprojekte: Projekte anlegen, Einheiten erfassen, Verkaufsstand im Blick behalten.
 - Landingpages: für jedes Objekt eine eigene Vermarktungsseite, ohne Webagentur.
 - Verkäufer-Portal: Verkäufer sehen den Stand ihres Verkaufs jederzeit selbst.
@@ -16,7 +16,7 @@ Betreiberin: Felsberg Consulting GmbH, Felsbergstrasse 2, 8625 Gossau ZH, Schwei
 ## Zielgruppen
 
 - Vermarkter: vermarkten, Projekte steuern, Verkäufer auf dem Laufenden halten.
-- Bewerter: Realwert mit Bauteil-Altersentwertung (auch bei mehreren Gebäuden), Ertragswert und Residualwert – gewichtet in Prozent, nachvollziehbar gerechnet statt geschätzt. Mit SIREA-Lageklassen, Baurecht, Wohnrecht und Nutzniessung, Standortdaten aus Bundesquellen, eigenen Textbausteinen sowie Versionierung und Abschluss-Freigabe. Als fertiges PDF-Gutachten im eigenen Auftritt.
+- Bewerter: Realwert mit Bauteil-Altersentwertung (auch bei mehreren Gebäuden), Ertragswert, Barwert und Residualwert – gewichtet in Prozent, nachvollziehbar gerechnet statt geschätzt. Mit SIREA-Lageklassen, Baurecht, Wohnrecht und Nutzniessung, Standortdaten aus Bundesquellen, eigenen Textbausteinen sowie Versionierung und Abschluss-Freigabe. Als fertiges PDF-Gutachten im eigenen Auftritt.
 - Spezialisten, die beides machen: alle Module in einer Plattform.
 
 ## Preise
@@ -25,14 +25,14 @@ Preis pro Benutzer und Monat, exkl. MwSt., mit Obergrenze pro Bürostandort und 
 
 - Testzugang: CHF 0 – einmalig pro Firma, unverbindlich testen mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt, ohne Kreditkarte. Sobald produktiv gearbeitet wird, braucht jeder aktive Sitzplatz ein bezahltes Paket (Vermarkter, Bewerter oder Spezialist).
 - Vermarkter: CHF 70 pro Benutzer und Monat, max. CHF 200 pro Bürostandort – Liegenschaften und Dossier, Neubauprojekte, Landingpages, Verkäufer-Portal.
-- Bewerter: CHF 90 pro Benutzer und Monat, max. CHF 300 pro Bürostandort – unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, SIREA-Lageklassen, Bundes-Standortdaten und Textbausteinen), unlimitierte Gutachten-Dossiers als PDF mit eigenem Logo und Verbandslogos (keine Gebühr pro Gutachten).
-- Spezialist: CHF 140 pro Benutzer und Monat, max. CHF 450 pro Bürostandort – alles aus Vermarkter plus Bewertungen mit Dossier.
+- Bewerter: CHF 90 pro Benutzer und Monat, max. CHF 300 pro Bürostandort – unlimitierte Bewertungen nach Realwert, Ertragswert, Barwert und Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, SIREA-Lageklassen, Bundes-Standortdaten und Textbausteinen), unlimitierte Gutachten-Dossiers als PDF mit eigenem Logo und Verbandslogos (keine Gebühr pro Gutachten).
+- Spezialist: CHF 140 pro Benutzer und Monat, max. CHF 450 pro Bürostandort – alles aus Vermarkter plus Bewertungen mit Dossier (Realwert, Ertragswert, Barwert, Residualwert).
 
 ## Fragen und Antworten
 
 ### Welche Bewertungsmethoden bietet Valanto?
 
-Realwert mit Altersentwertung nach Bauteilen (auch für mehrere Gebäude auf einer Parzelle), Ertragswert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, temporärer Nutzung und Standortdaten aus Bundesquellen. Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent. Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht.
+Realwert mit Altersentwertung nach Bauteilen (auch für mehrere Gebäude auf einer Parzelle), Ertragswert, Barwert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, temporärer Nutzung und Standortdaten aus Bundesquellen. Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent. Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht.
 
 ### Woher kommt der Verkehrswert?
 
@@ -65,7 +65,7 @@ Deutsch. Die Oberfläche lässt sich auch auf Englisch nutzen; Gutachten, Dossie
 ## Seiten
 
 - [Startseite](https://valanto.ch/): Funktionen, Zielgruppen, Preise sowie Fragen und Antworten
-- [Software für Immobilienbewertung und Verkehrswertgutachten](https://valanto.ch/software-immobilienbewertung/): Bewertungsmethoden (Realwert, Ertragswert, Residualwert), Lageklassen nach Naegeli und SIREA 2024/25, Standortdaten aus Bundesquellen, Gutachten als PDF, Preise für Bewerter – gerechnet statt automatisch geschätzt
+- [Software für Immobilienbewertung und Verkehrswertgutachten](https://valanto.ch/software-immobilienbewertung/): Bewertungsmethoden (Realwert, Ertragswert, Barwert, Residualwert), Lageklassen nach Naegeli und SIREA 2024/25, Standortdaten und amtliche Grundstücksinformationen, Verkehrswertgutachten als PDF, Preise für Bewerter, Fragen und Antworten
 - [Über Valanto](https://valanto.ch/ueber-uns/): Herkunft aus der Schweizer Bewertungspraxis
 - [Wissen](https://valanto.ch/wissen/): Fachartikel zur Immobilienbewertung
 - [Altersentwertung nach Bauteilen: So wird der Realwert nachvollziehbar](https://valanto.ch/wissen/altersentwertung-nach-bauteilen/): Altersentwertung im Realwert nach Bauteilen statt pauschal über das wirtschaftliche Alter, mit Richtwerten (Anteile und Lebensdauern) für Wohngebäude und einem Rechenbeispiel

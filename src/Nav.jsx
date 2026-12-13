@@ -49,6 +49,7 @@ export default function Nav() {
     { href: '/#audience', label: t('nav.forwho') },
     { href: '/#pricing', label: t('nav.pricing') },
     { href: '/#faq', label: t('nav.faq') },
+    { href: '/software-immobilienbewertung/', label: t('nav.valuation') },
     { href: '/ueber-uns/', label: t('nav.about') },
   ]
   return (

@@ -87,7 +87,7 @@ export const softwareApplication = {
   featureList: [
     'Liegenschaften erfassen – alle Objekte mit vollständigem Dossier an einem Ort',
     'Bewertungen mit Dossier – Verkehrswert nach Realwert mit Altersentwertung nach Bauteilen ' +
-      '(auch für mehrere Gebäude), Ertragswert und Residualwert, inkl. SIREA-Lageklassen, Baurecht, ' +
+      '(auch für mehrere Gebäude), Ertragswert, Barwert und Residualwert, inkl. SIREA-Lageklassen, Baurecht, ' +
       'Wohnrecht, Nutzniessung und Standortdaten aus Bundesquellen; Gutachten als PDF',
     'Neubauprojekte – Projekte anlegen, Einheiten erfassen, Verkaufsstand im Blick',
     'Landingpages – eigene Vermarktungsseite für jedes Objekt',
@@ -115,14 +115,15 @@ export const softwareApplication = {
     plan(
       'Bewerter',
       90,
-      'Unlimitierte Bewertungen nach Realwert, Ertragswert und Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, ' +
+      'Unlimitierte Bewertungen nach Realwert, Ertragswert, Barwert und Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, ' +
         'SIREA-Lageklassen, Bundes-Standortdaten und Textbausteinen), unlimitierte Gutachten-Dossiers als PDF ' +
         '(keine Gebühr pro Gutachten). Max. CHF 300 pro Bürostandort und Monat.',
     ),
     plan(
       'Spezialist',
       140,
-      'Alles aus Vermarkter plus Bewertungen mit Dossier – für alle, die beides machen. ' +
+      'Alles aus Vermarkter plus Bewertungen mit Dossier (Realwert, Ertragswert, Barwert, ' +
+        'Residualwert) – für alle, die beides machen. ' +
         'Max. CHF 450 pro Bürostandort und Monat.',
     ),
   ],
@@ -202,6 +203,22 @@ export const valuationPage = {
   publisher: { '@id': organization['@id'] },
 }
 
+/* Platzhalter {{bewerter}}, {{bewerterMax}}, {{spezialist}}, {{spezialistMax}}
+   in den Preis-Texten der Seite: Beträge aus pricing.plans (Reihenfolge
+   Vermarkter, Bewerter, Spezialist), die Obergrenze als «CHF 300.–» aus cap. */
+export function priceVars(plans) {
+  const [, bewerter = {}, spezialist = {}] = plans
+  const max = (cap = '') => cap.match(/CHF\s*[\d'’.]+–?/)?.[0] ?? cap
+  return {
+    bewerter: bewerter.price,
+    bewerterMax: max(bewerter.cap),
+    spezialist: spezialist.price,
+    spezialistMax: max(spezialist.cap),
+  }
+}
+
+const interpolate = (text, vars) => text.replace(/{{(\w+)}}/g, (m, key) => vars[key] ?? m)
+
 export const valuationBreadcrumb = {
   '@type': 'BreadcrumbList',
   '@id': `${valuationUrl}#breadcrumb`,
@@ -209,4 +226,21 @@ export const valuationBreadcrumb = {
     { '@type': 'ListItem', position: 1, name: 'Valanto', item: `${SITE_URL}/` },
     { '@type': 'ListItem', position: 2, name: de.valuationPage.h1, item: valuationUrl },
   ],
+}
+
+/* FAQPage der Bewertungs-Seite aus denselben Locale-Texten (valuationPage.faq),
+   Preise wie auf der Seite eingesetzt – zeichengleich zum sichtbaren Text. */
+const valuationPrices = priceVars(de.pricing.plans)
+
+export const valuationFaqPage = {
+  '@type': 'FAQPage',
+  '@id': `${valuationUrl}#faq`,
+  url: valuationUrl,
+  inLanguage: 'de-CH',
+  isPartOf: { '@id': website['@id'] },
+  mainEntity: de.valuationPage.faq.items.map(({ q, a }) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: interpolate(a, valuationPrices) },
+  })),
 }

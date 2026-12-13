@@ -22,9 +22,8 @@ export default function Wissen() {
       <div className="article-page__inner">
         <h1 className="knowledge__h1">{t('knowledge.h1')}</h1>
         <p className="knowledge__intro">{t('knowledge.intro')}</p>
-        {/* Interner Link zur Bewertungs-Seite (SEO 12/2026, Text Entwurf). */}
+        {/* Interner Link zur Bewertungs-Seite (SEO 12/2026, Text freigegeben 13.12.2026). */}
         <p className="knowledge__related">
-          {t('knowledge.valuationLinkIntro')}{' '}
           <a href={VALUATION_PATH}>{t('knowledge.valuationLink')}</a>
         </p>
 
