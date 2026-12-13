@@ -853,6 +853,16 @@ button:focus-visible,
   max-width: 40ch;
   text-wrap: pretty;
 }
+/* Link zur Seite «Software für Immobilienbewertung» auf Anthrazit,
+   Farben wie der Textlink im Abschluss-Band. */
+.aud__more {
+  margin-top: 18px;
+  font-size: 15.5px;
+  color: var(--bg);
+}
+.aud__more:hover {
+  color: var(--on-dark-soft);
+}
 .aud__img {
   display: block;
   width: 100%;
@@ -1333,19 +1343,29 @@ button:focus-visible,
    RESPONSIVE
    ============================================================ */
 
-@media (max-width: 900px) {
-  .nav {
-    padding: 14px var(--pad-x);
-  }
+/* Hauptnavigation: Seit dem Eintrag «Immobilienbewertung» (12/2026) passen
+   die sieben Links erst ab rund 1100 px in eine Zeile – darunter übernimmt
+   das Burger-Menü, statt dass Einträge zweizeilig umbrechen. Der Button
+   «Kostenlos testen» bleibt bis 900 px daneben sichtbar. */
+@media (max-width: 1100px) {
   .nav__links {
-    display: none;
-  }
-  .nav__login,
-  .nav__try {
     display: none;
   }
   .burger {
     display: flex;
+  }
+}
+.nav__links a {
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .nav {
+    padding: 14px var(--pad-x);
+  }
+  .nav__login,
+  .nav__try {
+    display: none;
   }
   .hero .inner {
     grid-template-columns: 1fr;
@@ -1926,6 +1946,19 @@ button:focus-visible,
   margin-bottom: 8px;
 }
 
+/* ---- Links im Fliesstext (Seite «Software für Immobilienbewertung») ---- */
+
+.article p a:not(.cta-textlink) {
+  color: var(--teal-text);
+  text-underline-offset: 3px;
+}
+.article__download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+}
+
 /* ---- Übersicht ---- */
 
 .knowledge__intro {
@@ -1934,6 +1967,16 @@ button:focus-visible,
   line-height: 1.6;
   color: var(--text);
   max-width: 60ch;
+}
+.knowledge__related {
+  margin-top: 12px;
+  font-size: calc(16px + var(--g) * 0.2);
+  color: var(--text);
+}
+.knowledge__related a {
+  color: var(--teal-text);
+  font-weight: 600;
+  text-underline-offset: 3px;
 }
 .knowledge__list {
   list-style: none;

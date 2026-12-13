@@ -10,6 +10,10 @@ export const APP_REGISTER_URL = 'https://app.valanto.ch/registrieren'
    Website (Fabian 18.10.2026); die Website verlinkt dorthin. */
 export const APP_TERMS_URL = 'https://app.valanto.ch/agb'
 
+/* Mustergutachten zum Hero-Deckblatt, ausgeliefert aus public/downloads/.
+   Verlinkt von der Startseite und von /software-immobilienbewertung/. */
+export const SAMPLE_REPORT_URL = '/downloads/valanto-mustergutachten-erlenbach.pdf'
+
 /* Kein Demo-Angebot mehr (Fabian 12.08.2026, nach Jürgs Nein zum Kalender
    vom 28.07.): Der Sekundär-CTA zeigt auf das Produktvideo (#video; die
    Produkt-Screens liegen unter #examples), später auf Erklär-Tutorials. Wer eine Demo will, schreibt uns via /kontakt. */

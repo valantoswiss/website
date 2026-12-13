@@ -20,6 +20,7 @@ export default function Footer() {
             <span className="footer__label">{t('footer.c1')}</span>
             <a href="/#features">{t('nav.features')}</a>
             <a href="/#pricing">{t('nav.pricing')}</a>
+            <a href="/software-immobilienbewertung/">{t('nav.valuation')}</a>
             {/* "Login" kehrt zurück, sobald die App öffentlich erreichbar ist. */}
           </div>
           <div className="footer__col">

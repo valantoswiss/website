@@ -14,8 +14,8 @@
     }
   },
   "meta": {
-    "title": "Valanto – Real Estate Software Switzerland: value and market",
-    "description": "Value and market in one tool – for marketers (brokers) and valuers. Built and hosted in Switzerland. Try it without obligation, no credit card needed."
+    "title": "Valanto – Swiss software for valuation and marketing",
+    "description": "Property valuation and marketing in one software. Create market valuation reports, PDF dossiers and landing pages. Developed in Switzerland. Try it for free."
   },
   "nav": {
     "features": "Features",
@@ -23,6 +23,7 @@
     "forwho": "Who it's for",
     "pricing": "Pricing",
     "faq": "FAQ",
+    "valuation": "Property valuation",
     "knowledge": "Knowledge",
     "about": "About",
     "login": "Login",
@@ -34,7 +35,7 @@
     "lead": "Properties, valuations and marketing in one workflow – instead of Excel, Word templates and isolated tools.",
     "cta1": "Try for free",
     "cta2": "See examples",
-    "coverAlt": "Cover page of a Valanto market value appraisal with property photo, the address Seestrasse 14, 8703 Erlenbach ZH and the assessed market value of CHF 1'240'000",
+    "coverAlt": "Cover page of a Valanto market valuation report with property photo, the address Seestrasse 14, 8703 Erlenbach ZH and the assessed market value of CHF 1'240'000",
     "coverDownload": "Download the sample appraisal (PDF in German, 2.6 MB)",
     "trust": "No credit card · Try without obligation · Swiss FADP compliant"
   },
@@ -51,7 +52,7 @@
     "intro": "Instead of three programs and duplicate data entry: with Valanto you work end to end in one place – from the first valuation to finished marketing.",
     "items": [
       { "t": "Capture properties", "d": "All your properties in one place – each with a complete dossier. You'll find everything again when you need it." },
-      { "t": "Valuations with dossier", "d": "Real value with component-level age depreciation (including multiple buildings), income value and residual value – with building rights, right of residence, usufruct, federal location data and a finished PDF appraisal." },
+      { "t": "Valuations with dossier", "d": "Cost approach (Realwert) with component-level age depreciation (including multiple buildings), income approach, present value method and residual method – with building rights, right of residence, usufruct, federal location data and a finished PDF appraisal." },
       { "t": "New-build projects", "d": "Set up projects, capture units and keep an eye on the sales status at any time." },
       { "t": "Landing pages", "d": "A dedicated marketing page for every property – no extra software, no web agency needed." },
       { "t": "Seller portal", "d": "Your sellers can check the status themselves at any time – fewer questions, fewer status emails for you." }
@@ -63,7 +64,7 @@
     "h2": "Built for your work",
     "items": [
       { "role": "Marketer", "text": "Market, steer projects, keep sellers up to date – without constantly switching programs.", "alt": "Building illustration of a new-build project with the note “3 of 12 flats still available”" },
-      { "role": "Valuer", "text": "Real value with component-level age depreciation (including multiple buildings), income value and residual value – weighted in percent, transparently calculated rather than estimated. Includes SIREA location classes, building rights, right of residence and usufruct, federal location data, reusable text blocks as well as versioning and completion approval. Delivered as a finished PDF appraisal in your branding.", "alt": "Valuation report page “Market value calculation” with real value and income value and their weighting, weighted interim value and applied market value of CHF 1'240'000" },
+      { "role": "Valuer", "more": "More about the valuation software", "text": "Cost approach (Realwert) with component-level age depreciation (including multiple buildings), income approach, present value method and residual method – weighted in percent, transparently calculated rather than estimated. Includes SIREA location classes, building rights, right of residence and usufruct, federal location data, reusable text blocks as well as versioning and completion approval. Delivered as a finished PDF appraisal in your branding.", "alt": "Valuation report page “Market value calculation” with cost approach (Realwert) and income approach and their weighting, weighted interim value and applied market value of CHF 1'240'000" },
       { "role": "Specialist", "text": "You do both? Then with Valanto you have everything on one continuous platform – with all modules.", "alt": "Cover page of a Valanto sales brochure with property photo, title, the address Seestrasse 14, 8703 Erlenbach ZH and the asking price of CHF 1'240'000", "alt2": "Detail of a public exposé with address, title, building zone, property type, condition and the asking price of CHF 1'240'000" }
     ]
   },
@@ -94,14 +95,14 @@
         "price": "CHF 90.–",
         "per": "per user / mo.",
         "cap": "max. CHF 300.– per office location",
-        "features": ["Real, income & residual value (incl. building rights, right of residence, usufruct, location classes)", "Federal location data & reusable text blocks", "Appraisal dossier as PDF with your logo & association logos", "Unlimited valuations & PDF exports – no fee per appraisal"]
+        "features": ["Cost approach (Realwert), income approach, present value & residual method (incl. building rights, right of residence, usufruct, location classes)", "Federal location data & reusable text blocks", "Appraisal dossier as PDF with your logo & association logos", "Unlimited valuations & PDF exports – no fee per appraisal"]
       },
       {
         "name": "Specialist",
         "price": "CHF 140.–",
         "per": "per user / mo.",
         "cap": "max. CHF 450.– per office location",
-        "features": ["Everything in Marketer", "Plus: valuations with dossier", "For those who value and market"]
+        "features": ["Everything in Marketer", "Plus: valuations with dossier (cost approach, income approach, present value and residual method)", "For those who value and market"]
       }
     ]
   },
@@ -116,7 +117,7 @@
   "faq": {
     "h2": "Questions and answers",
     "items": [
-      { "q": "Which valuation methods does Valanto offer?", "a": "Real value with age depreciation by building component (including multiple buildings on one plot), income value and residual value – including SIREA location classes, building rights, right of residence, usufruct, temporary use and location data from federal sources. You choose the methods for each valuation and weight them in percent. A DCF method has been prepared and is under professional review. There is no sales comparison method." },
+      { "q": "Which valuation methods does Valanto offer?", "a": "Cost approach (Realwert) with age depreciation by building component (including multiple buildings on one plot), income approach, present value method and residual method – including SIREA location classes, building rights, right of residence, usufruct, temporary use and location data from federal sources. You choose the methods for each valuation and weight them in percent. A DCF method has been prepared and is under professional review. There is no sales comparison method." },
       { "q": "Where does the market value come from?", "a": "From your inputs: the weighted average of the chosen methods, less deferred maintenance, right of residence and usufruct, and you can override it manually at any time. No external pricing models, no hedonic estimates, no AI in the value. Transparently calculated, not estimated." },
       { "q": "What can I export?", "a": "The appraisal report as PDF (archived on completion), the sales dossier as PDF, the exposé as a public page with a dossier version, contacts and invoices as CSV. There is no Word export." },
       { "q": "Can I import existing data?", "a": "Contacts as CSV, using a template. Enquiries from your website arrive directly in Valanto via an interface. On request, we transfer legacy data from a previous system for you. An import from the Federal Register of Buildings and Dwellings (GWR) is planned." },
@@ -196,6 +197,160 @@
     "intro": "Methods, reference values and worked examples for property valuation in Switzerland – as we apply them in Valanto.",
     "read": "Read article",
     "crumbsLabel": "Breadcrumb",
-    "germanOnly": "This article is only available in German."
+    "germanOnly": "This article is only available in German.",
+    "valuationLink": "Property valuation with Valanto"
+  },
+  "valuationPage": {
+    "_entwurf": "Entwurf: Übersetzung der von Fabian am 13.12.2026 freigegebenen DE-Fassung, noch nicht freigegeben (Sprachumschalter aus). Fachbegriffe nach Vorgabe 13.12.2026: Cost approach (Realwert), Income approach, Present value method, Residual method, Location class method, Market value, Market valuation report.",
+    "metaTitle": "Property valuation software Switzerland – Valanto",
+    "metaDescription": "Create traceable market valuation reports using the cost approach, income approach, present value method and residual method. As a PDF with your company logo. Try it for free.",
+    "h1": "Software for property valuation and market valuation reports",
+    "lead": "Valanto guides you step by step through the valuation of a property – from entering the property data and choosing the valuation methods to the finished market valuation report as a PDF.",
+    "lead2": "You set the assumptions and the weighting of the methods. Valanto handles the calculations and produces the report in your company's branding.",
+    "summary": {
+      "term": "In short:",
+      "text": "Valanto is Swiss valuation software for property professionals. You contribute your expertise and experience. Valanto supports you in calculating, documenting and producing your valuation reports."
+    },
+    "approach": {
+      "h2": "Traceable property valuation",
+      "paragraphs": [
+        "Automated property valuations allow a quick first estimate of market value. For a detailed market valuation report, the individual characteristics of a property, its use, its condition and the local circumstances are also decisive.",
+        "With Valanto, you set the valuation basis yourself. You combine and weight the chosen methods and take property-specific surcharges and discounts into account. The calculations remain traceable and can be adjusted if required."
+      ]
+    },
+    "methods": {
+      "h2": "Valuation methods",
+      "items": [
+        {
+          "term": "Cost approach (Realwert) –",
+          "text": "land value plus the building costs less age-related depreciation, structured by the Swiss construction cost plan (BKP). You calculate the depreciation with a weighted age table or by individual building components. Several buildings on one plot can also be taken into account."
+        },
+        {
+          "term": "Income approach –",
+          "text": "calculation based on rental income, market and actual rents, vacancies, operating costs, rental risks and capitalisation rates."
+        },
+        {
+          "term": "Present value method –",
+          "text": "calculation of today's value of future net use values over a limited useful life, taking discounted renewals into account."
+        },
+        {
+          "term": "Residual method –",
+          "text": "determination of the maximum land value of a property development, taking profit, risks and selling costs into account."
+        },
+        {
+          "term": "Rights and encumbrances –",
+          "text": "consideration of building rights, right of residence, usufruct and temporary surcharges and discounts."
+        }
+      ],
+      "note": "You choose the appropriate valuation methods for each property individually and set their weighting.",
+      "articleIntro": "Our expert article (in German) explains depreciation by building component:",
+      "articleLink": "Altersentwertung nach Bauteilen"
+    },
+    "location": {
+      "h2": "Location classes and land value",
+      "paragraphs": [
+        "For the location class method, you can use the Naegeli score method and the SIREA location classes 2024/25.",
+        "Depending on the chosen method, you assess the individual criteria or determine the land value share based on canton, municipality type and use.",
+        "For mixed-use properties, Valanto supports you with the weighting. You can justify increase and reduction factors individually and include the location class grid directly in the report."
+      ]
+    },
+    "federal": {
+      "h2": "Location data and official land information",
+      "intro": "Valanto supports your research on the location and the plot. Using the property address, you can retrieve public location data and official land information.",
+      "listIntro": "Depending on availability, the following information is available, among others:",
+      "items": [
+        "Plot number and EGRID",
+        "Plot area, building zone and public-law restrictions on land ownership in connected cantons",
+        "Public transport and public transport quality class",
+        "Road and railway noise",
+        "Earthquake zone and radon risk",
+        "Solar potential",
+        "Slope and orientation",
+        "Mobile phone antennas and high-voltage lines",
+        "Fibre optic availability and internet bandwidth",
+        "Shops, schools and kindergartens"
+      ],
+      "outro": "The information comes from public federal data, cantonal cadastres of public-law restrictions (ÖREB) and OpenStreetMap. You decide which of the available location data you include in the report."
+    },
+    "report": {
+      "h2": "Your market valuation report as a PDF",
+      "paragraphs": [
+        "Once the valuation is completed, Valanto produces a structured market valuation report in your company's branding.",
+        "Store your logo, your company colour, the responsible specialists and up to three association logos. Your own text modules make recurring reports easier to produce.",
+        "With versioning, the optional four-eyes approval and the archiving of completed reports, you keep track of your valuations."
+      ]
+    },
+    "pricing": {
+      "h2": "Pricing for property valuers",
+      "paragraphs": [
+        "With the «Valuer» plan, you create unlimited property valuations and market valuation reports. There are no additional costs per report.",
+        "The plan costs {{bewerter}} per user and month, at most {{bewerterMax}} per office location.",
+        "If you also want to market your properties, the «Specialist» plan is available for {{spezialist}} per user and month, at most {{spezialistMax}} per office location.",
+        "All prices exclude VAT. Subscriptions can be cancelled monthly."
+      ],
+      "link": "See all plans and prices"
+    },
+    "faq": {
+      "h2": "Questions and answers",
+      "items": [
+        {
+          "q": "What is property valuation software?",
+          "a": "Property valuation software supports professionals in calculating and documenting the value of a property. With Valanto, you enter the property data, choose the valuation methods and produce a market valuation report as a PDF."
+        },
+        {
+          "q": "Who is Valanto for?",
+          "a": "Valanto is suited to independent property valuers, valuation firms and property companies that value and market properties. You contribute your expertise and experience. Valanto supports you in calculating, documenting and producing your valuation reports."
+        },
+        {
+          "q": "Which valuation methods does Valanto support?",
+          "a": "Cost approach (Realwert), income approach, present value method and residual method, plus building rights, right of residence, usufruct and temporary surcharges and discounts. You choose the methods for each property and set their weighting."
+        },
+        {
+          "q": "Is there a DCF or comparative method?",
+          "a": "The discounted cash flow method (DCF) is currently under professional review and not yet enabled. A comparative method is currently not part of the feature set."
+        },
+        {
+          "q": "How does Valanto differ from an automated property valuation?",
+          "a": "Automated valuations allow a quick first estimate of market value. With Valanto, you set the valuation basis yourself, combine and weight the methods and take property-specific surcharges and discounts into account. The calculations remain traceable and can be adjusted if required."
+        },
+        {
+          "q": "Can I create a market valuation report as a PDF with Valanto?",
+          "a": "Yes. Once the valuation is completed, Valanto produces a structured market valuation report as a PDF in your company's branding. Completed reports are archived."
+        },
+        {
+          "q": "Can I use my own company logo?",
+          "a": "Yes. You store your logo, your company colour, the responsible specialists and up to three association logos."
+        },
+        {
+          "q": "Which location data is available?",
+          "a": [
+            "Valanto supports your research on the plot and the surroundings of a property.",
+            "Depending on availability, you can retrieve plot number, EGRID, public transport connections, public transport quality class, road and railway noise, earthquake zone, radon risk, solar potential, slope and orientation, mobile phone antennas and high-voltage lines as well as fibre optic availability and internet bandwidth. Shops, schools and kindergartens in the surroundings are also taken into account.",
+            "In connected cantons, plot area, building zone and public-law restrictions on land ownership are also available.",
+            "You decide which of the available location data is included in the report."
+          ]
+        },
+        {
+          "q": "What does a property valuation with Valanto cost?",
+          "a": "The «Valuer» plan costs {{bewerter}} per user and month, at most {{bewerterMax}} per office location, with unlimited valuations. There are no additional costs per report. All prices exclude VAT."
+        },
+        {
+          "q": "Can I try the valuation software for free?",
+          "a": "Yes. You can try Valanto for free and without a time limit. The trial access includes one property, one valuation and one new-build project. Example data that has already been entered is also available to help you get to know the software. No credit card is required."
+        },
+        {
+          "q": "Where is my data stored?",
+          "a": "Your data is stored on servers in Switzerland at Infomaniak. We handle your data in accordance with the Swiss Federal Act on Data Protection (FADP)."
+        }
+      ]
+    },
+    "closing": {
+      "h2": "Try property valuation for free",
+      "paragraphs": [
+        "Get to know Valanto with a ready-made example valuation or create your first own market valuation report straight away.",
+        "The free trial access includes one property, one valuation and one new-build project. You need no credit card and can try Valanto without time pressure."
+      ],
+      "cta": "Try Valanto for free"
+    }
   }
 }

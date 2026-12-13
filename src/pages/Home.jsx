@@ -4,8 +4,8 @@ import { useTranslation } from 'react-i18next'
 import { ChevronDown, FileDown, House, Lock, Maximize2 } from 'lucide-react'
 import Seo from '../Seo.jsx'
 import ClosingCta from '../ClosingCta.jsx'
-import { APP_REGISTER_URL } from '../links.js'
-import { faqPage, softwareApplication } from '../structuredData.js'
+import { APP_REGISTER_URL, SAMPLE_REPORT_URL } from '../links.js'
+import { faqPage, softwareApplication, VALUATION_PATH } from '../structuredData.js'
 import heroCover from '../assets/screenshots/hero-gutachten-cover.webp'
 import shotRaster2160 from '../assets/screenshots/bewertung-bauteil-raster-2160.webp'
 import shotSummary2160 from '../assets/screenshots/bewertung-zusammenfassung-2160.webp'
@@ -66,9 +66,6 @@ function Lightbox({ src, alt, caption, onClose }) {
     document.body,
   )
 }
-
-/* Mustergutachten zum Hero-Deckblatt, ausgeliefert aus public/downloads/. */
-const SAMPLE_REPORT_URL = '/downloads/valanto-mustergutachten-erlenbach.pdf'
 
 function Hero() {
   const { t } = useTranslation()
@@ -351,6 +348,12 @@ function Audience() {
                   <h3 className="aud__role">{a.role}</h3>
                   <div className="aud__rule" />
                   <p className="aud__text">{a.text}</p>
+                  {/* Interner Link zur Bewertungs-Seite (SEO 12/2026, Text freigegeben 13.12.2026). */}
+                  {a.more && (
+                    <a className="cta-textlink aud__more" href={VALUATION_PATH}>
+                      {a.more}
+                    </a>
+                  )}
                 </div>
                 {media && (
                   <figure className={`aud__media aud__media--${media.layout}`}>
