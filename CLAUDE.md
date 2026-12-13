@@ -22,7 +22,7 @@ Marketing-Site (Vite/React, vite-react-ssg, i18n DE/FR/EN). Hosting seit 12.08.2
 
 - Jede Seite unter `src/pages/` rendert genau ein `<Seo>` (`src/Seo.jsx`) mit Titel, Beschreibung und Pfad – daraus entstehen beim Build title, description, canonical, Open Graph und JSON-LD im vorgerenderten HTML. Diese Tags gehören nicht in `index.html`.
 - Strukturierte Daten liegen in `src/structuredData.js`; ändern sich Preise oder Funktionen in den Locales, dort und in `public/llms.txt` nachziehen.
-- Neue Route: auch in `public/sitemap.xml` und `public/llms.txt` eintragen.
+- Neue Route: auch in `public/sitemap.xml`, `public/llms.txt` und `SITEMAP_SOURCES` in `vite.config.js` eintragen. Der Build setzt das Sitemap-`lastmod` aus dem letzten Git-Commit der dort genannten Quelldateien.
 
 ## Inhalte
 

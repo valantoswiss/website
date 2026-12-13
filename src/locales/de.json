@@ -14,8 +14,8 @@
     }
   },
   "meta": {
-    "title": "Valanto – Immobiliensoftware Schweiz: bewerten und vermarkten",
-    "description": "Bewerten und vermarkten in einem Werkzeug – für Vermarkter (Makler) und Bewerter. Entwickelt und gehostet in der Schweiz. Unverbindlich testen, keine Kreditkarte nötig."
+    "title": "Valanto – Software für Immobilienbewertung und Vermarktung, Schweiz",
+    "description": "Immobilienbewertung und Vermarktung in einem Werkzeug: Verkehrswertgutachten nach Realwert, Ertragswert und Residualwert, Dossiers und Landingpages. Aus der Schweiz."
   },
   "nav": {
     "features": "Funktionen",
@@ -23,6 +23,7 @@
     "forwho": "Für wen",
     "pricing": "Preise",
     "faq": "Fragen",
+    "valuation": "Immobilienbewertung",
     "knowledge": "Wissen",
     "about": "Über uns",
     "login": "Login",
@@ -63,7 +64,7 @@
     "h2": "Gemacht für Ihre Arbeit",
     "items": [
       { "role": "Vermarkter", "text": "Vermarkten, Projekte steuern, Verkäufer auf dem Laufenden halten – ohne ständig das Programm zu wechseln.", "alt": "Gebäude-Illustration eines Neubauprojekts mit dem Hinweis «Noch 3 von 12 Wohnungen frei»" },
-      { "role": "Bewerter", "text": "Realwert mit Bauteil-Altersentwertung (auch bei mehreren Gebäuden), Ertragswert und Residualwert – gewichtet in Prozent, nachvollziehbar gerechnet statt geschätzt. Mit SIREA-Lageklassen, Baurecht, Wohnrecht und Nutzniessung, Standortdaten aus Bundesquellen, eigenen Textbausteinen sowie Versionierung und Abschluss-Freigabe. Als fertiges PDF-Gutachten in Ihrem Auftritt.", "alt": "Gutachten-Seite «Berechnung Verkehrswert» mit Realwert und Ertragswert samt Gewichtung, gewichtetem Zwischenwert und verwendetem Verkehrswert von CHF 1'240'000" },
+      { "role": "Bewerter", "text": "Realwert mit Bauteil-Altersentwertung (auch bei mehreren Gebäuden), Ertragswert und Residualwert – gewichtet in Prozent, nachvollziehbar gerechnet statt geschätzt. Mit SIREA-Lageklassen, Baurecht, Wohnrecht und Nutzniessung, Standortdaten aus Bundesquellen, eigenen Textbausteinen sowie Versionierung und Abschluss-Freigabe. Als fertiges PDF-Gutachten in Ihrem Auftritt.", "more": "Mehr zur Bewertungssoftware", "alt": "Gutachten-Seite «Berechnung Verkehrswert» mit Realwert und Ertragswert samt Gewichtung, gewichtetem Zwischenwert und verwendetem Verkehrswert von CHF 1'240'000" },
       { "role": "Spezialist", "text": "Sie machen beides? Dann haben Sie mit Valanto alles in einer durchgängigen Plattform – mit allen Modulen.", "alt": "Deckblatt einer Verkaufsdokumentation aus Valanto mit Objektfoto, Titel, Adresse Seestrasse 14, 8703 Erlenbach ZH und Verkaufspreis CHF 1'240'000", "alt2": "Ausschnitt eines öffentlichen Exposés mit Adresse, Titel, Bauzone, Objektart, Zustand und Verkaufspreis CHF 1'240'000" }
     ]
   },
@@ -196,6 +197,60 @@
     "intro": "Methoden, Richtwerte und Rechenbeispiele zur Immobilienbewertung in der Schweiz – so, wie wir sie in Valanto umsetzen.",
     "read": "Artikel lesen",
     "crumbsLabel": "Brotkrumen",
-    "germanOnly": "Dieser Artikel ist nur auf Deutsch verfügbar."
+    "germanOnly": "Dieser Artikel ist nur auf Deutsch verfügbar.",
+    "valuationLinkIntro": "Wie Valanto bewertet:",
+    "valuationLink": "Software für Immobilienbewertung"
+  },
+  "valuationPage": {
+    "_entwurf": "Entwurf 13.12.2026, alle Texte unter valuationPage von Fabian freizugeben (Seite /software-immobilienbewertung/).",
+    "metaTitle": "Software für Immobilienbewertung und Verkehrswertgutachten – Valanto",
+    "metaDescription": "Verkehrswertgutachten nach Realwert, Ertragswert und Residualwert – gerechnet statt geschätzt, mit Lageklassen, Standortdaten aus Bundesquellen und PDF im eigenen Auftritt.",
+    "h1": "Software für Immobilienbewertung und Verkehrswertgutachten",
+    "lead": "Valanto führt Sie Schritt für Schritt durch die Bewertung einer Liegenschaft – von den Basisdaten über Realwert und Ertragswert bis zum fertigen Gutachten als PDF. Jede Zahl stammt aus Ihren Eingaben und bleibt im Gutachten nachvollziehbar.",
+    "summary": {
+      "term": "Kurz gesagt:",
+      "text": "Valanto ist keine automatische Schätzung. Sie wählen die Bewertungsmethoden, gewichten sie und legen die Annahmen fest; Valanto rechnet, dokumentiert und gibt das Gutachten in Ihrem Auftritt aus."
+    },
+    "approach": {
+      "h2": "Gerechnet statt geschätzt",
+      "paragraphs": [
+        "Automatische Bewertungen leiten einen Preis statistisch aus Vergleichsdaten ab, etwa mit hedonischen Modellen. Sie eignen sich für eine rasche Ersteinschätzung. Ein Verkehrswertgutachten verlangt etwas anderes: Jeder Schritt muss sich begründen lassen.",
+        "Darum rechnet Valanto den Verkehrswert aus Ihren Eingaben: der gewichtete Mittelwert der gewählten Methoden, abzüglich Reparaturstau, Wohnrecht und Nutzniessung, jederzeit von Hand übersteuerbar. Keine externen Preismodelle, keine hedonischen Schätzungen, keine KI im Wert."
+      ]
+    },
+    "methods": {
+      "h2": "Bewertungsmethoden",
+      "items": [
+        { "term": "Realwert:", "text": "Landwert und Zeitwert der Bauten, gegliedert nach BKP. Die Altersentwertung rechnen Sie als gewichtete Alterstabelle oder nach Bauteilen – auch für mehrere Gebäude auf einer Parzelle." },
+        { "term": "Ertragswert:", "text": "aus den Mieterträgen je Nutzung (Ist- und Marktmiete), Leerstand, Bewirtschaftungskosten, Mietzinsrisiko und Kapitalisierungssatz." },
+        { "term": "Residualwert:", "text": "für den maximalen Landwert einer Entwicklung, mit eigenen Abzügen für Gewinn, Risiko und Verkaufskosten." },
+        { "term": "Rechte und Lasten:", "text": "Baurecht, Wohnrecht, Nutzniessung sowie temporäre Zu- und Abschläge." },
+        { "term": "Gewichtung:", "text": "Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent." }
+      ],
+      "note": "Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht.",
+      "articleIntro": "Wie die Altersentwertung nach Bauteilen funktioniert, zeigt unser Fachartikel:",
+      "articleLink": "Altersentwertung nach Bauteilen"
+    },
+    "location": {
+      "h2": "Lageklassen",
+      "paragraphs": [
+        "Für die Lageklassenmethode stehen zwei Varianten zur Wahl: die Noten-Methode nach Naegeli, bei der Sie je Nutzung fünf Kriterien benoten, und der Landwertanteil nach den SIREA-Lageklassen 2024/25, abgeleitet aus Kanton, Gemeindetyp und Nutzung.",
+        "Bei mehreren Nutzungen schlägt Valanto die Gewichtung vor. Steigerungs- und Reduktionsfaktoren erfassen Sie mit Begründung, und das Raster erscheint auf Wunsch im Gutachten."
+      ]
+    },
+    "federal": {
+      "h2": "Standortdaten aus Bundesquellen",
+      "text": "Zur Objektadresse holt Valanto Daten aus offenen Quellen des Bundes über geo.admin.ch: Parzelle und EGRID aus der amtlichen Vermessung, die nächsten Haltestellen des öffentlichen Verkehrs und – in den angebundenen Kantonen – den Auszug aus dem ÖREB-Kataster. Läden, Schulen und Kindergärten in der Umgebung ergänzt Valanto aus OpenStreetMap."
+    },
+    "report": {
+      "h2": "Das Gutachten als PDF in Ihrem Auftritt",
+      "text": "Am Ende steht ein fertiges Gutachten als PDF: mit Ihrem Logo und Ihrer Akzentfarbe, Ansprechperson, Titel unter der Unterschrift und bis zu drei Verbandslogos. Eigene Textbausteine, Versionierung und eine Abschluss-Freigabe gehören dazu; beim Abschluss wird das Gutachten archiviert."
+    },
+    "pricing": {
+      "h2": "Preise für Bewerter",
+      "text": "Das Paket Bewerter kostet {{bewerter}} pro Benutzer und Monat, {{bewerterCap}} – mit unlimitierten Bewertungen und PDF-Exporten, ohne Gebühr pro Gutachten. Wer zusätzlich vermarktet, wählt das Paket Spezialist für {{spezialist}} pro Benutzer und Monat, {{spezialistCap}}. Alle Preise exkl. MwSt., monatlich kündbar.",
+      "trial": "Zum Testen erhält jede Firma einen einmaligen Testzugang mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt – ohne Kreditkarte.",
+      "link": "Alle Pakete und Preise ansehen"
+    }
   }
 }

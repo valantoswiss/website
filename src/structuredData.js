@@ -178,3 +178,35 @@ export const knowledgeFaqPage = {
     acceptedAnswer: { '@type': 'Answer', text: a },
   })),
 }
+
+/* Seite «Software für Immobilienbewertung» (src/pages/
+   SoftwareImmobilienbewertung.jsx): WebPage mit dem Produkt als Hauptthema
+   und Brotkrumen Start › Seite. Titel und Beschreibung sind dieselben
+   Locale-Texte wie im <head> (Entwurf, siehe valuationPage in de.json).
+   Das SoftwareApplication-Schema hängt die Seite zusätzlich an, damit das
+   referenzierte @id auf der Seite selbst aufgelöst wird. */
+export const VALUATION_PATH = '/software-immobilienbewertung/'
+const valuationUrl = `${SITE_URL}${VALUATION_PATH}`
+
+export const valuationPage = {
+  '@type': 'WebPage',
+  '@id': `${valuationUrl}#webpage`,
+  url: valuationUrl,
+  name: de.valuationPage.metaTitle,
+  description: de.valuationPage.metaDescription,
+  inLanguage: 'de-CH',
+  isPartOf: { '@id': website['@id'] },
+  about: { '@id': softwareApplication['@id'] },
+  mainEntity: { '@id': softwareApplication['@id'] },
+  breadcrumb: { '@id': `${valuationUrl}#breadcrumb` },
+  publisher: { '@id': organization['@id'] },
+}
+
+export const valuationBreadcrumb = {
+  '@type': 'BreadcrumbList',
+  '@id': `${valuationUrl}#breadcrumb`,
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Valanto', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: de.valuationPage.h1, item: valuationUrl },
+  ],
+}

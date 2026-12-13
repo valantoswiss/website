@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { ArrowRight } from 'lucide-react'
 import Seo from '../Seo.jsx'
 import { article, PATH } from '../content/altersentwertung.js'
+import { VALUATION_PATH } from '../structuredData.js'
 
 /**
  * Übersicht «Wissen». Vorerst ein Artikel; die Einleitung ist ein Platzhalter,
@@ -21,6 +22,11 @@ export default function Wissen() {
       <div className="article-page__inner">
         <h1 className="knowledge__h1">{t('knowledge.h1')}</h1>
         <p className="knowledge__intro">{t('knowledge.intro')}</p>
+        {/* Interner Link zur Bewertungs-Seite (SEO 12/2026, Text Entwurf). */}
+        <p className="knowledge__related">
+          {t('knowledge.valuationLinkIntro')}{' '}
+          <a href={VALUATION_PATH}>{t('knowledge.valuationLink')}</a>
+        </p>
 
         <ul className="knowledge__list">
           <li>

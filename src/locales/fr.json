@@ -14,8 +14,8 @@
     }
   },
   "meta": {
-    "title": "Valanto – Logiciel immobilier suisse : estimer et commercialiser",
-    "description": "Estimer et commercialiser dans un seul outil – pour les commercialisateurs (courtiers) et les évaluateurs. Conçu et hébergé en Suisse. Essai sans engagement, sans carte de crédit."
+    "title": "Valanto – Logiciel d'évaluation et de commercialisation immobilière, Suisse",
+    "description": "Évaluation et commercialisation immobilière dans un seul outil : expertises de valeur vénale selon la valeur réelle, de rendement et résiduelle, dossiers et pages de destination. Made in Switzerland."
   },
   "nav": {
     "features": "Fonctions",
@@ -23,6 +23,7 @@
     "forwho": "Pour qui",
     "pricing": "Tarifs",
     "faq": "Questions",
+    "valuation": "Évaluation immobilière",
     "knowledge": "Savoir",
     "about": "À propos",
     "login": "Connexion",
@@ -63,7 +64,7 @@
     "h2": "Conçu pour votre travail",
     "items": [
       { "role": "Commercialisateur", "text": "Commercialiser, piloter des projets, tenir les vendeurs informés – sans changer sans cesse de logiciel.", "alt": "Illustration du bâtiment d'un projet de construction neuve avec la mention « Encore 3 appartements libres sur 12 »" },
-      { "role": "Évaluateur", "text": "Valeur réelle avec dépréciation par éléments de construction (y compris pour plusieurs bâtiments), valeur de rendement et valeur résiduelle – pondérées en pourcentage, calculées de manière traçable plutôt qu'estimées. Avec classes de situation SIREA, droit de superficie, droit d'habitation et usufruit, données de localisation de sources fédérales, modules de texte réutilisables ainsi que gestion des versions et validation de clôture. Livré en rapport d'expertise PDF à votre image.", "alt": "Page d'expertise « Calcul de la valeur vénale » avec valeur réelle et valeur de rendement et leur pondération, valeur intermédiaire pondérée et valeur vénale retenue de CHF 1'240'000" },
+      { "role": "Évaluateur", "more": "En savoir plus sur le logiciel d'évaluation", "text": "Valeur réelle avec dépréciation par éléments de construction (y compris pour plusieurs bâtiments), valeur de rendement et valeur résiduelle – pondérées en pourcentage, calculées de manière traçable plutôt qu'estimées. Avec classes de situation SIREA, droit de superficie, droit d'habitation et usufruit, données de localisation de sources fédérales, modules de texte réutilisables ainsi que gestion des versions et validation de clôture. Livré en rapport d'expertise PDF à votre image.", "alt": "Page d'expertise « Calcul de la valeur vénale » avec valeur réelle et valeur de rendement et leur pondération, valeur intermédiaire pondérée et valeur vénale retenue de CHF 1'240'000" },
       { "role": "Spécialiste", "text": "Vous faites les deux ? Avec Valanto, vous avez tout sur une plateforme continue – avec tous les modules.", "alt": "Page de garde d'une documentation de vente Valanto avec photo de l'objet, titre, l'adresse Seestrasse 14, 8703 Erlenbach ZH et prix de vente de CHF 1'240'000", "alt2": "Extrait d'un exposé public avec adresse, titre, zone à bâtir, type d'objet, état et prix de vente de CHF 1'240'000" }
     ]
   },
@@ -196,6 +197,60 @@
     "intro": "Méthodes, valeurs indicatives et exemples de calcul pour l’évaluation immobilière en Suisse – tels que nous les appliquons dans Valanto.",
     "read": "Lire l’article",
     "crumbsLabel": "Fil d’Ariane",
-    "germanOnly": "Cet article est disponible uniquement en allemand."
+    "germanOnly": "Cet article est disponible uniquement en allemand.",
+    "valuationLinkIntro": "Comment Valanto évalue :",
+    "valuationLink": "Logiciel d'évaluation immobilière"
+  },
+  "valuationPage": {
+    "_entwurf": "Entwurf 13.12.2026, Übersetzung des DE-Entwurfs, von Fabian freizugeben (Seite /software-immobilienbewertung/).",
+    "metaTitle": "Logiciel d'évaluation immobilière et d'expertises de valeur vénale – Valanto",
+    "metaDescription": "Expertises de valeur vénale selon la valeur réelle, la valeur de rendement et la valeur résiduelle – calculées plutôt qu'estimées, avec classes de situation, données fédérales et PDF à vos couleurs.",
+    "h1": "Logiciel d'évaluation immobilière et d'expertises de valeur vénale",
+    "lead": "Valanto vous guide pas à pas dans l'évaluation d'un bien – des données de base à la valeur réelle et à la valeur de rendement, jusqu'à l'expertise finale en PDF. Chaque chiffre provient de vos saisies et reste traçable dans l'expertise.",
+    "summary": {
+      "term": "En bref :",
+      "text": "Valanto n'est pas une estimation automatique. Vous choisissez les méthodes d'évaluation, les pondérez et fixez les hypothèses ; Valanto calcule, documente et produit l'expertise à vos couleurs."
+    },
+    "approach": {
+      "h2": "Calculé plutôt qu'estimé",
+      "paragraphs": [
+        "Les évaluations automatiques déduisent un prix de données comparatives par la statistique, par exemple avec des modèles hédonistes. Elles conviennent à une première estimation rapide. Une expertise de valeur vénale exige autre chose : chaque étape doit pouvoir être justifiée.",
+        "C'est pourquoi Valanto calcule la valeur vénale à partir de vos saisies : la moyenne pondérée des méthodes choisies, déduction faite des travaux en retard, du droit d'habitation et de l'usufruit, modifiable manuellement à tout moment. Pas de modèles de prix externes, pas d'estimations hédonistes, pas d'IA dans la valeur."
+      ]
+    },
+    "methods": {
+      "h2": "Méthodes d'évaluation",
+      "items": [
+        { "term": "Valeur réelle :", "text": "valeur du terrain et valeur actuelle des constructions, structurées selon le CFC. Vous calculez la dépréciation liée à l'âge par tableau d'âge pondéré ou par éléments de construction – aussi pour plusieurs bâtiments sur une parcelle." },
+        { "term": "Valeur de rendement :", "text": "à partir des revenus locatifs par affectation (loyer effectif et loyer du marché), de la vacance, des frais d'exploitation, du risque locatif et du taux de capitalisation." },
+        { "term": "Valeur résiduelle :", "text": "pour la valeur maximale du terrain d'un développement, avec vos propres déductions pour bénéfice, risque et frais de vente." },
+        { "term": "Droits et charges :", "text": "droit de superficie, droit d'habitation, usufruit ainsi que majorations et réductions temporaires." },
+        { "term": "Pondération :", "text": "vous choisissez les méthodes pour chaque évaluation et les pondérez en pour cent." }
+      ],
+      "note": "Une méthode DCF est préparée et fait l'objet d'un examen technique. Il n'y a pas de méthode par comparaison.",
+      "articleIntro": "Notre article spécialisé (en allemand) explique la dépréciation par éléments de construction :",
+      "articleLink": "Altersentwertung nach Bauteilen"
+    },
+    "location": {
+      "h2": "Classes de situation",
+      "paragraphs": [
+        "Deux variantes de la méthode des classes de situation sont disponibles : la méthode des notes selon Naegeli, où vous notez cinq critères par affectation, et la part de la valeur du terrain selon les classes de situation SIREA 2024/25, dérivée du canton, du type de commune et de l'affectation.",
+        "En cas d'affectations multiples, Valanto propose la pondération. Vous saisissez les facteurs d'augmentation et de réduction avec justification, et la grille figure dans l'expertise si vous le souhaitez."
+      ]
+    },
+    "federal": {
+      "h2": "Données de localisation de sources fédérales",
+      "text": "Pour l'adresse du bien, Valanto récupère des données de sources ouvertes de la Confédération via geo.admin.ch : parcelle et EGRID de la mensuration officielle, les arrêts de transports publics les plus proches et – dans les cantons raccordés – l'extrait du cadastre RDPPF. Valanto complète les commerces, écoles et jardins d'enfants alentour à partir d'OpenStreetMap."
+    },
+    "report": {
+      "h2": "L'expertise en PDF à vos couleurs",
+      "text": "Au final, une expertise prête en PDF : avec votre logo et votre couleur d'accent, la personne de contact, le titre sous la signature et jusqu'à trois logos d'associations. Modules de texte propres, gestion des versions et validation de clôture sont inclus ; à la clôture, l'expertise est archivée."
+    },
+    "pricing": {
+      "h2": "Prix pour les évaluateurs",
+      "text": "Le forfait Évaluateur coûte {{bewerter}} par utilisateur et par mois, {{bewerterCap}} – évaluations et exports PDF illimités, sans frais par expertise. Si vous commercialisez aussi, choisissez le forfait Spécialiste à {{spezialist}} par utilisateur et par mois, {{spezialistCap}}. Tous les prix hors TVA, résiliables chaque mois.",
+      "trial": "Pour tester, chaque entreprise reçoit un accès d'essai unique avec un bien, une évaluation et un projet de construction neuve – sans carte de crédit.",
+      "link": "Voir tous les forfaits et prix"
+    }
   }
 }
