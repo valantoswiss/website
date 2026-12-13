@@ -52,7 +52,7 @@ Ja. Logo und Akzentfarbe prägen Gutachten, Dossier, Exposé, Verkäufer-Portal,
 
 ### Was passiert mit meinen Daten, wenn ich kündige?
 
-Das Abo ist monatlich kündbar. Ihre Daten erhalten Sie auf Anfrage innert 30 Tagen in einem gängigen Format, danach werden sie gelöscht, soweit keine Aufbewahrungspflicht besteht. Sie können Ihr Konto auch selbst löschen. Gehostet wird in der Schweiz bei Infomaniak in Genf, mit täglichen verschlüsselten Backups.
+Das Abo ist monatlich kündbar. Ihre Daten erhalten Sie auf Anfrage innert 30 Tagen in einem gängigen Format, danach werden sie gelöscht, soweit keine Aufbewahrungspflicht besteht. Sie können Ihr Konto auch selbst löschen. Gehostet wird in der Schweiz bei Infomaniak in Genf, mit täglichen Backups.
 
 ### Was ist ein Bürostandort?
 
