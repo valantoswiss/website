@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { ChevronDown, FileDown, House, Lock, Maximize2 } from 'lucide-react'
 import Seo from '../Seo.jsx'
 import ClosingCta from '../ClosingCta.jsx'
-import { APP_REGISTER_URL, SAMPLE_REPORT_URL } from '../links.js'
+import { APP_REGISTER_URL, SAMPLE_REPORT_URL, SHOW_SAMPLE_REPORT } from '../links.js'
 import { faqPage, softwareApplication, VALUATION_PATH } from '../structuredData.js'
 import heroCover from '../assets/screenshots/hero-gutachten-cover.webp'
 import shotRaster2160 from '../assets/screenshots/bewertung-bauteil-raster-2160.webp'
@@ -103,10 +103,12 @@ function Hero() {
           {/* Das ganze Gutachten zum Deckblatt: PDF aus der App vom Beispielobjekt
               Seestrasse 14, 8703 Erlenbach ZH (19.10.2026, Quelle
               medien/valanto-screenshots/gutachten-seestrasse-14.pdf). Nur deutsch. */}
-          <a className="cta-textlink hero__download" href={SAMPLE_REPORT_URL} download>
-            <FileDown size={18} aria-hidden="true" />
-            {t('hero.coverDownload')}
-          </a>
+          {SHOW_SAMPLE_REPORT && (
+            <a className="cta-textlink hero__download" href={SAMPLE_REPORT_URL} download>
+              <FileDown size={18} aria-hidden="true" />
+              {t('hero.coverDownload')}
+            </a>
+          )}
         </div>
       </div>
     </section>

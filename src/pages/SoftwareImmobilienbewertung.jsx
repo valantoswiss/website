@@ -3,7 +3,7 @@ import { FileDown } from 'lucide-react'
 import Seo from '../Seo.jsx'
 import ClosingCta from '../ClosingCta.jsx'
 import { PATH as ARTICLE_PATH } from '../content/altersentwertung.js'
-import { SAMPLE_REPORT_URL } from '../links.js'
+import { SAMPLE_REPORT_URL, SHOW_SAMPLE_REPORT } from '../links.js'
 import {
   priceVars,
   softwareApplication,
@@ -98,12 +98,14 @@ export default function SoftwareImmobilienbewertung() {
             <Paragraphs items={list('report.paragraphs')} />
             {/* Derselbe Download wie beim Hero-Deckblatt; keine neuen
                 Vorschaubilder, solange das Musterobjekt offen ist. */}
-            <p>
-              <a className="cta-textlink article__download" href={SAMPLE_REPORT_URL} download>
-                <FileDown size={18} aria-hidden="true" />
-                {t('hero.coverDownload')}
-              </a>
-            </p>
+            {SHOW_SAMPLE_REPORT && (
+              <p>
+                <a className="cta-textlink article__download" href={SAMPLE_REPORT_URL} download>
+                  <FileDown size={18} aria-hidden="true" />
+                  {t('hero.coverDownload')}
+                </a>
+              </p>
+            )}
 
             <h2>{p('pricing.h2')}</h2>
             <Paragraphs items={list('pricing.paragraphs', prices)} />
