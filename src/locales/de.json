@@ -201,7 +201,6 @@
     "valuationLink": "Immobilienbewertung mit Valanto"
   },
   "valuationPage": {
-    "_entwurf": "Freigegeben von Fabian 13.12.2026 (PR #52) mit seinen Anpassungen; neu und noch Entwurf: faq.items (Antworten aus freigegebenen Texten abgeleitet) und die Präzisierungen in federal.items (Erdbebenzone, Fläche nur in angebundenen Kantonen).",
     "metaTitle": "Software für Immobilienbewertung Schweiz – Valanto",
     "metaDescription": "Erstellen Sie nachvollziehbare Verkehrswertgutachten mit Realwert, Ertragswert, Barwert und Residualwert. Als PDF mit Ihrem Firmenlogo. Kostenlos testen.",
     "h1": "Software für Immobilienbewertung und Verkehrswertgutachten",
@@ -261,10 +260,13 @@
       "items": [
         "Grundstücksnummer und EGRID",
         "Grundstücksfläche, Bauzone und öffentlich-rechtliche Eigentumsbeschränkungen in angebundenen Kantonen",
-        "Anbindung an den öffentlichen Verkehr und ÖV-Güteklasse",
+        "Öffentlicher Verkehr und ÖV-Güteklasse",
         "Strassen- und Eisenbahnlärm",
-        "Erdbebenzone und Radonbelastung",
+        "Erdbebenzone und Radonrisiko",
         "Solarpotenzial",
+        "Hangneigung und Ausrichtung",
+        "Mobilfunkantennen und Hochspannungsleitungen",
+        "Glasfaserverfügbarkeit und Internetbandbreite",
         "Einkaufsmöglichkeiten, Schulen und Kindergärten"
       ],
       "outro": "Die Informationen stammen aus öffentlichen Bundesdaten, kantonalen ÖREB-Katastern und OpenStreetMap. Sie entscheiden, welche verfügbaren Standortdaten Sie ins Gutachten übernehmen."
@@ -296,7 +298,7 @@
         },
         {
           "q": "Für wen eignet sich Valanto?",
-          "a": "Für Immobilienfachleute, die Verkehrswertgutachten erstellen: Bewerterinnen und Bewerter sowie Spezialisten, die Liegenschaften bewerten und vermarkten. Sie bringen Ihre Fachkenntnisse und Erfahrung ein, Valanto übernimmt Berechnung, Dokumentation und Gutachten."
+          "a": "Valanto eignet sich für selbständige Immobilienbewerter, Bewertungsbüros und Immobilienunternehmen, die Liegenschaften bewerten und vermarkten. Sie bringen Ihre Fachkenntnisse und Erfahrung ein. Valanto unterstützt Sie bei der Berechnung, Dokumentation und Erstellung Ihrer Gutachten."
         },
         {
           "q": "Welche Bewertungsmethoden unterstützt Valanto?",
@@ -304,7 +306,7 @@
         },
         {
           "q": "Gibt es ein DCF- oder Vergleichswertverfahren?",
-          "a": "Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht."
+          "a": "Das Discounted-Cashflow-Verfahren (DCF) befindet sich derzeit in der fachlichen Prüfung und ist noch nicht freigeschaltet. Ein Vergleichswertverfahren gehört aktuell nicht zum Funktionsumfang."
         },
         {
           "q": "Was unterscheidet Valanto von einer automatischen Immobilienbewertung?",
@@ -320,7 +322,12 @@
         },
         {
           "q": "Welche Standortdaten stehen zur Verfügung?",
-          "a": "Je nach Verfügbarkeit unter anderem Grundstücksnummer und EGRID, in angebundenen Kantonen Grundstücksfläche, Bauzone und öffentlich-rechtliche Eigentumsbeschränkungen, dazu ÖV-Anbindung und ÖV-Güteklasse, Strassen- und Eisenbahnlärm, Erdbebenzone, Radonbelastung, Solarpotenzial sowie Einkaufsmöglichkeiten, Schulen und Kindergärten. Sie entscheiden, was ins Gutachten kommt."
+          "a": [
+            "Valanto unterstützt Sie bei der Recherche zum Grundstück und zur Umgebung einer Liegenschaft.",
+            "Je nach Verfügbarkeit lassen sich Grundstücksnummer, EGRID, ÖV-Anbindung, ÖV-Güteklasse, Strassen- und Eisenbahnlärm, Erdbebenzone, Radonrisiko, Solarpotenzial, Hangneigung und Ausrichtung, Mobilfunkantennen und Hochspannungsleitungen sowie Glasfaserverfügbarkeit und Internetbandbreite abrufen. Auch Einkaufsmöglichkeiten, Schulen und Kindergärten in der Umgebung werden berücksichtigt.",
+            "In angebundenen Kantonen stehen zusätzlich Grundstücksfläche, Bauzone und öffentlich-rechtliche Eigentumsbeschränkungen zur Verfügung.",
+            "Sie entscheiden, welche verfügbaren Standortdaten ins Gutachten übernommen werden."
+          ]
         },
         {
           "q": "Was kostet eine Immobilienbewertung mit Valanto?",
@@ -328,11 +335,11 @@
         },
         {
           "q": "Kann ich die Bewertungssoftware kostenlos testen?",
-          "a": "Ja. Der kostenlose Testzugang umfasst eine eigene Liegenschaft, eine Bewertung und ein Neubauprojekt. Sie benötigen keine Kreditkarte."
+          "a": "Ja. Sie können Valanto kostenlos und ohne zeitliche Begrenzung testen. Der Testzugang umfasst eine eigene Liegenschaft, eine Bewertung und ein Neubauprojekt. Zusätzlich stehen Ihnen bereits erfasste Beispieldaten zum Kennenlernen zur Verfügung. Eine Kreditkarte ist nicht erforderlich."
         },
         {
           "q": "Wo werden meine Daten gespeichert?",
-          "a": "In der Schweiz, bei Infomaniak in Genf, mit täglichen verschlüsselten Backups. Wir behandeln Ihre Daten nach Schweizer Datenschutzrecht (revDSG)."
+          "a": "Ihre Daten werden auf Servern in der Schweiz bei Infomaniak gespeichert. Wir behandeln Ihre Daten nach den Vorgaben des Schweizer Datenschutzgesetzes (DSG)."
         }
       ]
     },

@@ -16,10 +16,9 @@ import {
 /**
  * Landingpage «Software für Immobilienbewertung» (SEO, Dezember 2026).
  *
- * Texte (Locales, Schlüssel valuationPage) von Fabian am 13.12.2026 mit
- * seinen Anpassungen freigegeben (PR #52). Noch ENTWURF sind die
- * FAQ-Antworten und die Präzisierungen der Standortdaten-Liste; FR/EN sind
- * Übersetzungs-Entwürfe. Belegt aus der Website und der App (Hilfe
+ * DE-Texte (Locales, Schlüssel valuationPage) von Fabian am 13.12.2026
+ * freigegeben (PR #52); FR/EN sind Übersetzungs-Entwürfe (Sprachumschalter
+ * aus). Belegt aus der Website und der App (Hilfe
  * resources/help/de/03-bewertung.md und 05-team-und-pakete.md,
  * LocationDataTopic.php, config/geodata.php, ParcelDataFinder.php,
  * OerebExtractParser.php, MicroLocationFinder.php; origin/main 13.12.2026).
@@ -114,10 +113,14 @@ export default function SoftwareImmobilienbewertung() {
 
             <h2>{p('faq.h2')}</h2>
             <div className="article__faq">
+              {/* Eine Antwort ist ein String oder eine Liste von Absätzen;
+                  das FAQPage-Schema fügt die Absätze mit Leerzeile zusammen. */}
               {list('faq.items', prices).map(({ q, a }) => (
                 <div key={q} className="article__faq-item">
                   <h3>{q}</h3>
-                  <p>{a}</p>
+                  {[].concat(a).map((text) => (
+                    <p key={text}>{text}</p>
+                  ))}
                 </div>
               ))}
             </div>

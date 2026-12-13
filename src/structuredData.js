@@ -183,7 +183,7 @@ export const knowledgeFaqPage = {
 /* Seite «Software für Immobilienbewertung» (src/pages/
    SoftwareImmobilienbewertung.jsx): WebPage mit dem Produkt als Hauptthema
    und Brotkrumen Start › Seite. Titel und Beschreibung sind dieselben
-   Locale-Texte wie im <head> (Entwurf, siehe valuationPage in de.json).
+   Locale-Texte wie im <head> (valuationPage in de.json, freigegeben 13.12.2026).
    Das SoftwareApplication-Schema hängt die Seite zusätzlich an, damit das
    referenzierte @id auf der Seite selbst aufgelöst wird. */
 export const VALUATION_PATH = '/software-immobilienbewertung/'
@@ -229,7 +229,8 @@ export const valuationBreadcrumb = {
 }
 
 /* FAQPage der Bewertungs-Seite aus denselben Locale-Texten (valuationPage.faq),
-   Preise wie auf der Seite eingesetzt – zeichengleich zum sichtbaren Text. */
+   Preise wie auf der Seite eingesetzt – zeichengleich zum sichtbaren Text.
+   Antworten mit mehreren Absätzen werden mit Leerzeile zusammengefügt. */
 const valuationPrices = priceVars(de.pricing.plans)
 
 export const valuationFaqPage = {
@@ -241,6 +242,9 @@ export const valuationFaqPage = {
   mainEntity: de.valuationPage.faq.items.map(({ q, a }) => ({
     '@type': 'Question',
     name: q,
-    acceptedAnswer: { '@type': 'Answer', text: interpolate(a, valuationPrices) },
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: [].concat(a).map((part) => interpolate(part, valuationPrices)).join('\n\n'),
+    },
   })),
 }

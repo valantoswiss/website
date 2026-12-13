@@ -201,7 +201,7 @@
     "valuationLink": "L'évaluation immobilière avec Valanto"
   },
   "valuationPage": {
-    "_entwurf": "Entwurf: Übersetzung der von Fabian am 13.12.2026 freigegebenen DE-Fassung, noch nicht freigegeben.",
+    "_entwurf": "Entwurf: Übersetzung der von Fabian am 13.12.2026 freigegebenen DE-Fassung, noch nicht freigegeben (Sprachumschalter aus).",
     "metaTitle": "Logiciel d'évaluation immobilière Suisse – Valanto",
     "metaDescription": "Établissez des expertises de valeur vénale traçables avec la valeur réelle, la valeur de rendement, la valeur actualisée et la valeur résiduelle. En PDF avec le logo de votre entreprise. Essai gratuit.",
     "h1": "Logiciel d'évaluation immobilière et d'expertises de valeur vénale",
@@ -261,10 +261,13 @@
       "items": [
         "Numéro de bien-fonds et EGRID",
         "Surface du bien-fonds, zone d'affectation et restrictions de droit public à la propriété foncière dans les cantons raccordés",
-        "Desserte par les transports publics et niveau de qualité de desserte",
+        "Transports publics et niveau de qualité de desserte",
         "Bruit routier et ferroviaire",
-        "Zone sismique et exposition au radon",
+        "Zone sismique et risque radon",
         "Potentiel solaire",
+        "Pente et orientation",
+        "Antennes de téléphonie mobile et lignes à haute tension",
+        "Disponibilité de la fibre optique et bande passante Internet",
         "Commerces, écoles et jardins d'enfants"
       ],
       "outro": "Les informations proviennent de données fédérales publiques, des cadastres RDPPF cantonaux et d'OpenStreetMap. Vous décidez quelles données de localisation disponibles vous reprenez dans l'expertise."
@@ -296,7 +299,7 @@
         },
         {
           "q": "À qui s'adresse Valanto ?",
-          "a": "Aux professionnels de l'immobilier qui établissent des expertises de valeur vénale : évaluatrices et évaluateurs ainsi que spécialistes qui évaluent et commercialisent des biens. Vous apportez vos connaissances et votre expérience, Valanto se charge du calcul, de la documentation et de l'expertise."
+          "a": "Valanto s'adresse aux évaluateurs immobiliers indépendants, aux bureaux d'évaluation et aux entreprises immobilières qui évaluent et commercialisent des biens. Vous apportez vos connaissances et votre expérience. Valanto vous assiste dans le calcul, la documentation et l'établissement de vos expertises."
         },
         {
           "q": "Quelles méthodes d'évaluation Valanto prend-il en charge ?",
@@ -304,7 +307,7 @@
         },
         {
           "q": "Existe-t-il une méthode DCF ou par comparaison ?",
-          "a": "Une méthode DCF est préparée et fait l'objet d'un examen technique. Il n'y a pas de méthode par comparaison."
+          "a": "La méthode des flux de trésorerie actualisés (DCF) fait actuellement l'objet d'un examen technique et n'est pas encore activée. Une méthode par comparaison ne fait actuellement pas partie des fonctionnalités."
         },
         {
           "q": "Qu'est-ce qui distingue Valanto d'une évaluation immobilière automatique ?",
@@ -320,7 +323,12 @@
         },
         {
           "q": "Quelles données de localisation sont disponibles ?",
-          "a": "Selon la disponibilité, notamment le numéro de bien-fonds et l'EGRID, dans les cantons raccordés la surface, la zone d'affectation et les restrictions de droit public, ainsi que la desserte et le niveau de qualité des transports publics, le bruit routier et ferroviaire, la zone sismique, l'exposition au radon, le potentiel solaire et les commerces, écoles et jardins d'enfants. Vous décidez de ce qui figure dans l'expertise."
+          "a": [
+            "Valanto vous aide dans vos recherches sur le terrain et les environs d'un bien.",
+            "Selon la disponibilité, vous pouvez consulter le numéro de bien-fonds, l'EGRID, la desserte et le niveau de qualité de desserte des transports publics, le bruit routier et ferroviaire, la zone sismique, le risque radon, le potentiel solaire, la pente et l'orientation, les antennes de téléphonie mobile et les lignes à haute tension ainsi que la disponibilité de la fibre optique et la bande passante Internet. Les commerces, écoles et jardins d'enfants alentour sont également pris en compte.",
+            "Dans les cantons raccordés, la surface du bien-fonds, la zone d'affectation et les restrictions de droit public à la propriété foncière sont en outre disponibles.",
+            "Vous décidez quelles données de localisation disponibles sont reprises dans l'expertise."
+          ]
         },
         {
           "q": "Combien coûte une évaluation immobilière avec Valanto ?",
@@ -328,11 +336,11 @@
         },
         {
           "q": "Puis-je tester le logiciel d'évaluation gratuitement ?",
-          "a": "Oui. L'accès d'essai gratuit comprend un bien, une évaluation et un projet de construction neuve. Aucune carte de crédit n'est nécessaire."
+          "a": "Oui. Vous pouvez tester Valanto gratuitement et sans limite de temps. L'accès d'essai comprend un bien, une évaluation et un projet de construction neuve. Des données d'exemple déjà saisies sont en outre à votre disposition pour découvrir le logiciel. Aucune carte de crédit n'est nécessaire."
         },
         {
           "q": "Où mes données sont-elles stockées ?",
-          "a": "En Suisse, chez Infomaniak à Genève, avec des sauvegardes quotidiennes chiffrées. Nous traitons vos données selon le droit suisse de la protection des données (nLPD)."
+          "a": "Vos données sont stockées sur des serveurs en Suisse chez Infomaniak. Nous traitons vos données conformément à la loi suisse sur la protection des données (LPD)."
         }
       ]
     },
