@@ -70,7 +70,7 @@
   },
   "pricing": {
     "h2": "A plan for your role",
-    "intro": "Price per user, per month, capped per office location and plan – cancel any month. To try it out, every company gets a one-time trial access with one property, one valuation and one new-build project.",
+    "intro": "Price per user, per month, capped per office location and plan – cancel any month. To try it out, every company gets a one-time trial access with no expiry date, with one property, one valuation and one new-build project.",
     "note": "All prices excl. VAT · One office location equals one account. · All plans compliant with the Swiss FADP (revDSG), hosted in Switzerland. · Multiple locations, branch networks and other models: flat-rate solution on request.",
     "boxes": [
       {
@@ -95,7 +95,7 @@
         "price": "CHF 90.–",
         "per": "per user / mo.",
         "cap": "max. CHF 300.– per office location",
-        "features": ["Cost approach (Realwert), income approach, present value & residual method (incl. building rights, right of residence, usufruct, location classes)", "Federal location data & reusable text blocks", "Appraisal dossier as PDF with your logo & association logos", "Unlimited valuations & PDF exports – no fee per appraisal"]
+        "features": ["Cost approach (Realwert), income approach, present value & residual method (incl. building rights, right of residence, usufruct, location classes)", "Federal location data & reusable text blocks", "Appraisal dossier as PDF with your logo", "Unlimited valuations & PDF exports – no fee per appraisal"]
       },
       {
         "name": "Specialist",
@@ -119,9 +119,9 @@
     "items": [
       { "q": "Which valuation methods does Valanto offer?", "a": "Cost approach (Realwert) with age depreciation by building component (including multiple buildings on one plot), income approach, present value method and residual method – including SIREA location classes, building rights, right of residence, usufruct, temporary use and location data from federal sources. You choose the methods for each valuation and weight them in percent. A DCF method has been prepared and is under professional review. There is no sales comparison method." },
       { "q": "Where does the market value come from?", "a": "From your inputs: the weighted average of the chosen methods, less deferred maintenance, right of residence and usufruct, and you can override it manually at any time. No external pricing models, no hedonic estimates, no AI in the value. Transparently calculated, not estimated." },
-      { "q": "What can I export?", "a": "The appraisal report as PDF (archived on completion), the sales dossier as PDF, the exposé as a public page with a dossier version, contacts and invoices as CSV. There is no Word export." },
+      { "q": "What can I export?", "a": "The appraisal report as PDF (archived on completion), the sales dossier as PDF, the exposé as a public page with a dossier version, and contacts as CSV. There is no Word export." },
       { "q": "Can I import existing data?", "a": "Contacts as CSV, using a template. Enquiries from your website arrive directly in Valanto via an interface. On request, we transfer legacy data from a previous system for you. An import from the Federal Register of Buildings and Dwellings (GWR) is planned." },
-      { "q": "Does my logo appear in the appraisal report?", "a": "Yes. Your logo and accent colour shape the appraisal report, dossier, exposé, seller portal, invoices, project page and website widget. Plus contact photo, contact person, title below the signature and up to three association logos in the dossier." },
+      { "q": "Does my logo appear in the appraisal report?", "a": "Yes. Your logo and accent colour shape the appraisal report, dossier, exposé, seller portal, project page and website widget. Plus contact photo, contact person, title below the signature and up to three association logos in the dossier." },
       { "q": "What happens to my data if I cancel?", "a": "The subscription can be cancelled monthly. On request, you receive your data within 30 days in a common format; after that it is deleted unless a retention obligation applies. You can also delete your account yourself. Hosting is in Switzerland with Infomaniak in Geneva, with daily backups." },
       { "q": "What is an office location?", "a": "One office location equals one account. The cap per plan applies to all users of that account. Multiple locations and branch networks: flat-rate solution on request." },
       { "q": "What language does Valanto run in?", "a": "German. The interface can also be used in English; appraisal reports, dossiers and legal texts are in German." }
@@ -276,7 +276,7 @@
       "h2": "Your market valuation report as a PDF",
       "paragraphs": [
         "Once the valuation is completed, Valanto produces a structured market valuation report in your company's branding.",
-        "Store your logo, your company colour, the responsible specialists and up to three association logos. Your own text modules make recurring reports easier to produce.",
+        "Store your logo, your company colour and the responsible specialists. Your own text modules make recurring reports easier to produce.",
         "With versioning, the optional four-eyes approval and the archiving of completed reports, you keep track of your valuations."
       ]
     },
@@ -319,7 +319,7 @@
         },
         {
           "q": "Can I use my own company logo?",
-          "a": "Yes. You store your logo, your company colour, the responsible specialists and up to three association logos."
+          "a": "Yes. You store your logo, your company colour and the responsible specialists."
         },
         {
           "q": "Which location data is available?",

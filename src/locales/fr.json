@@ -70,7 +70,7 @@
   },
   "pricing": {
     "h2": "Une offre pour votre rôle",
-    "intro": "Prix par utilisateur et par mois, avec plafond par site de bureau et par offre – résiliable chaque mois. Pour essayer, chaque entreprise dispose d'un accès d'essai unique avec un bien, une estimation et un projet de construction.",
+    "intro": "Prix par utilisateur et par mois, avec plafond par site de bureau et par offre – résiliable chaque mois. Pour essayer, chaque entreprise dispose d'un accès d'essai unique, sans date d'expiration, avec un bien, une estimation et un projet de construction.",
     "note": "Tous les prix HT · Un site correspond à un compte. · Toutes les offres conformes à la nLPD, hébergées en Suisse. · Plusieurs sites, réseaux de succursales et autres modèles : forfait sur demande.",
     "boxes": [
       {
@@ -95,7 +95,7 @@
         "price": "CHF 90.–",
         "per": "par utilisateur / mois",
         "cap": "max. CHF 300.– par site de bureau",
-        "features": ["Valeur réelle, de rendement, actualisée & résiduelle (droit de superficie, d'habitation, usufruit, classes de situation)", "Données de localisation fédérales & modules de texte", "Dossier d'expertise PDF avec votre logo & logos d'associations", "Estimations et exports PDF illimités – sans frais par expertise"]
+        "features": ["Valeur réelle, de rendement, actualisée & résiduelle (droit de superficie, d'habitation, usufruit, classes de situation)", "Données de localisation fédérales & modules de texte", "Dossier d'expertise PDF avec votre logo", "Estimations et exports PDF illimités – sans frais par expertise"]
       },
       {
         "name": "Spécialiste",
@@ -119,9 +119,9 @@
     "items": [
       { "q": "Quelles méthodes d'évaluation Valanto propose-t-il ?", "a": "Valeur réelle avec dépréciation par éléments de construction (y compris pour plusieurs bâtiments sur une parcelle), valeur de rendement, valeur actualisée et valeur résiduelle – incluant classes de situation SIREA, droit de superficie, droit d'habitation, usufruit, utilisation temporaire et données de localisation de sources fédérales. Vous choisissez les méthodes pour chaque estimation et les pondérez en pourcentage. Une méthode DCF est préparée et fait l'objet d'un examen technique. Il n'existe pas de méthode comparative." },
       { "q": "D'où vient la valeur vénale ?", "a": "De vos saisies : la moyenne pondérée des méthodes choisies, déduction faite du retard d'entretien, du droit d'habitation et de l'usufruit, modifiable à la main à tout moment. Pas de modèles de prix externes, pas d'estimations hédoniques, pas d'IA dans la valeur. Calculée de manière traçable, sans approximation." },
-      { "q": "Que puis-je exporter ?", "a": "Le rapport d'expertise en PDF (archivé à la clôture), le dossier de vente en PDF, l'exposé sous forme de page publique avec une version dossier, les contacts et les factures en CSV. Il n'y a pas d'export Word." },
+      { "q": "Que puis-je exporter ?", "a": "Le rapport d'expertise en PDF (archivé à la clôture), le dossier de vente en PDF, l'exposé sous forme de page publique avec une version dossier, ainsi que les contacts en CSV. Il n'y a pas d'export Word." },
       { "q": "Puis-je importer des données existantes ?", "a": "Les contacts en CSV, avec un modèle. Les demandes provenant de votre site web arrivent directement dans Valanto via une interface. Sur demande, nous reprenons pour vous les données d'un ancien système. Un import depuis le Registre fédéral des bâtiments et des logements (RegBL) est prévu." },
-      { "q": "Mon logo figure-t-il dans le rapport d'expertise ?", "a": "Oui. Le logo et la couleur d'accent marquent le rapport d'expertise, le dossier, l'exposé, le portail vendeurs, les factures, la page de projet et le widget pour votre site web. S'y ajoutent la photo de contact, la personne de contact, le titre sous la signature et jusqu'à trois logos d'associations dans le dossier." },
+      { "q": "Mon logo figure-t-il dans le rapport d'expertise ?", "a": "Oui. Le logo et la couleur d'accent marquent le rapport d'expertise, le dossier, l'exposé, le portail vendeurs, la page de projet et le widget pour votre site web. S'y ajoutent la photo de contact, la personne de contact, le titre sous la signature et jusqu'à trois logos d'associations dans le dossier." },
       { "q": "Qu'advient-il de mes données si je résilie ?", "a": "L'abonnement est résiliable chaque mois. Sur demande, vous recevez vos données dans un délai de 30 jours dans un format courant ; elles sont ensuite supprimées, sauf obligation de conservation. Vous pouvez aussi supprimer votre compte vous-même. L'hébergement se fait en Suisse chez Infomaniak à Genève, avec des sauvegardes quotidiennes." },
       { "q": "Qu'est-ce qu'un site ?", "a": "Un site correspond à un compte. Le plafond par offre s'applique à tous les utilisateurs de ce compte. Plusieurs sites et réseaux de succursales : forfait sur demande." },
       { "q": "Dans quelle langue Valanto fonctionne-t-il ?", "a": "En allemand. L'interface peut aussi être utilisée en anglais ; les rapports d'expertise, les dossiers et les textes juridiques sont en allemand." }
@@ -276,7 +276,7 @@
       "h2": "Votre expertise de valeur vénale en PDF",
       "paragraphs": [
         "Une fois l'évaluation terminée, Valanto établit une expertise de valeur vénale structurée aux couleurs de votre entreprise.",
-        "Enregistrez votre logo, la couleur de votre entreprise, les spécialistes responsables et jusqu'à trois logos d'associations. Vos propres modules de texte facilitent l'établissement d'expertises récurrentes.",
+        "Enregistrez votre logo, la couleur de votre entreprise et les spécialistes responsables. Vos propres modules de texte facilitent l'établissement d'expertises récurrentes.",
         "Grâce à la gestion des versions, à la validation optionnelle selon le principe des quatre yeux et à l'archivage des expertises terminées, vous gardez une vue d'ensemble de vos évaluations."
       ]
     },
@@ -319,7 +319,7 @@
         },
         {
           "q": "Puis-je utiliser le logo de mon entreprise ?",
-          "a": "Oui. Vous enregistrez votre logo, la couleur de votre entreprise, les spécialistes responsables et jusqu'à trois logos d'associations."
+          "a": "Oui. Vous enregistrez votre logo, la couleur de votre entreprise et les spécialistes responsables."
         },
         {
           "q": "Quelles données de localisation sont disponibles ?",
