@@ -1,6 +1,5 @@
 import { useTranslation } from 'react-i18next'
 import { Brand, SwissCross } from './Brand.jsx'
-import { resetConsent } from './consent.js'
 import { APP_TERMS_URL } from './links.js'
 
 export default function Footer() {
@@ -36,13 +35,6 @@ export default function Footer() {
             <a href="/impressum/">{t('footer.imprint')}</a>
             <a href="/datenschutz/">{t('footer.privacy')}</a>
             <a href={APP_TERMS_URL}>{t('footer.terms')}</a>
-            <button
-              type="button"
-              className="footer__linkbtn"
-              onClick={() => resetConsent()}
-            >
-              {t('footer.cookieSettings')}
-            </button>
           </div>
         </div>
         <div className="footer__copy">{t('footer.copy')}</div>

@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next'
 import { Outlet } from 'react-router-dom'
 import Nav, { LANG_SWITCH_ENABLED } from './Nav.jsx'
 import Footer from './Footer.jsx'
-import CookieBanner from './CookieBanner.jsx'
 
 export default function Layout() {
   const { i18n } = useTranslation()
@@ -25,10 +24,6 @@ export default function Layout() {
       <a className="skip-link" href="#main">
         Zum Inhalt
       </a>
-      {/* Direkt nach dem Skip-Link: das Banner (fest am unteren Rand) ist so das
-          erste Tab-Ziel statt das letzte, und Tastaturnutzer beantworten es,
-          bevor es Inhalt verdeckt. */}
-      <CookieBanner />
       <Nav />
       <main id="main">
         <Outlet />
