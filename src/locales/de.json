@@ -70,7 +70,7 @@
   },
   "pricing": {
     "h2": "Ein Paket für Ihre Rolle",
-    "intro": "Preis pro Benutzer und Monat, mit Obergrenze pro Bürostandort und Paket – monatlich kündbar. Zum Testen erhält jede Firma einen einmaligen Testzugang mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt.",
+    "intro": "Preis pro Benutzer und Monat, mit Obergrenze pro Bürostandort und Paket – monatlich kündbar. Zum Testen erhält jede Firma einen einmaligen Testzugang ohne Ablaufdatum mit je einer Liegenschaft, einer Bewertung und einem Neubauprojekt.",
     "note": "Alle Preise exkl. MwSt. · Ein Bürostandort entspricht einem Konto. · Alle Pakete datenschutzkonform nach revDSG, gehostet in der Schweiz. · Mehrere Standorte, Filialnetze und andere Modelle: Pauschallösung auf Anfrage.",
     "boxes": [
       {
@@ -95,7 +95,7 @@
         "price": "CHF 90.–",
         "per": "pro Benutzer / Mt.",
         "cap": "max. CHF 300.– pro Bürostandort",
-        "features": ["Realwert, Ertragswert, Barwert & Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, Lageklassen)", "Standortdaten aus Bundesquellen & eigene Textbausteine", "Gutachten-Dossier als PDF mit eigenem Logo & Verbandslogos", "Unlimitierte Bewertungen & PDF-Exporte – keine Gebühr pro Gutachten"]
+        "features": ["Realwert, Ertragswert, Barwert & Residualwert (inkl. Baurecht, Wohnrecht, Nutzniessung, Lageklassen)", "Standortdaten aus Bundesquellen & eigene Textbausteine", "Gutachten-Dossier als PDF mit eigenem Logo", "Unlimitierte Bewertungen & PDF-Exporte – keine Gebühr pro Gutachten"]
       },
       {
         "name": "Spezialist",
@@ -119,9 +119,9 @@
     "items": [
       { "q": "Welche Bewertungsmethoden bietet Valanto?", "a": "Realwert mit Altersentwertung nach Bauteilen (auch für mehrere Gebäude auf einer Parzelle), Ertragswert, Barwert und Residualwert – inklusive SIREA-Lageklassen, Baurecht, Wohnrecht, Nutzniessung, temporärer Nutzung und Standortdaten aus Bundesquellen. Sie wählen die Methoden pro Bewertung und gewichten sie in Prozent. Ein DCF-Verfahren ist vorbereitet und wird fachlich geprüft. Ein Vergleichswertverfahren gibt es nicht." },
       { "q": "Woher kommt der Verkehrswert?", "a": "Aus Ihren Eingaben: der gewichtete Mittelwert der gewählten Methoden, abzüglich Reparaturstau, Wohnrecht und Nutzniessung, jederzeit von Hand übersteuerbar. Keine externen Preismodelle, keine hedonischen Schätzungen, keine KI im Wert. Nachvollziehbar gerechnet, nicht geschätzt." },
-      { "q": "Was kann ich exportieren?", "a": "Das Gutachten als PDF (beim Abschluss archiviert), das Verkaufsdossier als PDF, das Exposé als öffentliche Seite mit Dossier-Fassung, Kontakte und Rechnungen als CSV. Word-Export gibt es nicht." },
+      { "q": "Was kann ich exportieren?", "a": "Das Gutachten als PDF (beim Abschluss archiviert), das Verkaufsdossier als PDF, das Exposé als öffentliche Seite mit Dossier-Fassung sowie Kontakte als CSV. Word-Export gibt es nicht." },
       { "q": "Kann ich bestehende Daten importieren?", "a": "Kontakte als CSV mit Vorlage. Anfragen von Ihrer Website kommen über eine Schnittstelle direkt in Valanto. Altdaten aus einem früheren System übernehmen wir auf Anfrage für Sie. Ein Import aus dem Gebäuderegister (GWR) ist geplant." },
-      { "q": "Erscheint mein Logo im Gutachten?", "a": "Ja. Logo und Akzentfarbe prägen Gutachten, Dossier, Exposé, Verkäufer-Portal, Rechnungen, Projektseite und Homepage-Widget. Dazu Kontaktfoto, Ansprechperson, Titel unter der Unterschrift und bis zu drei Verbandslogos im Dossier." },
+      { "q": "Erscheint mein Logo im Gutachten?", "a": "Ja. Logo und Akzentfarbe prägen Gutachten, Dossier, Exposé, Verkäufer-Portal, Projektseite und Homepage-Widget. Dazu Kontaktfoto, Ansprechperson, Titel unter der Unterschrift und bis zu drei Verbandslogos im Dossier." },
       { "q": "Was passiert mit meinen Daten, wenn ich kündige?", "a": "Das Abo ist monatlich kündbar. Ihre Daten erhalten Sie auf Anfrage innert 30 Tagen in einem gängigen Format, danach werden sie gelöscht, soweit keine Aufbewahrungspflicht besteht. Sie können Ihr Konto auch selbst löschen. Gehostet wird in der Schweiz bei Infomaniak in Genf, mit täglichen Backups." },
       { "q": "Was ist ein Bürostandort?", "a": "Ein Bürostandort entspricht einem Konto. Die Obergrenze pro Paket gilt für alle Benutzer dieses Kontos. Mehrere Standorte und Filialnetze: Pauschallösung auf Anfrage." },
       { "q": "In welcher Sprache läuft Valanto?", "a": "Deutsch. Die Oberfläche lässt sich auch auf Englisch nutzen; Gutachten, Dossiers und Rechtstexte sind auf Deutsch." }
@@ -275,7 +275,7 @@
       "h2": "Ihr Verkehrswertgutachten als PDF",
       "paragraphs": [
         "Nach Abschluss der Bewertung erstellt Valanto ein strukturiertes Verkehrswertgutachten im Erscheinungsbild Ihrer Firma.",
-        "Hinterlegen Sie Ihr Logo, Ihre Firmenfarbe, die zuständigen Fachpersonen und bis zu drei Verbandslogos. Eigene Textbausteine erleichtern Ihnen die Erstellung wiederkehrender Gutachten.",
+        "Hinterlegen Sie Ihr Logo, Ihre Firmenfarbe und die zuständigen Fachpersonen. Eigene Textbausteine erleichtern Ihnen die Erstellung wiederkehrender Gutachten.",
         "Mit der Versionierung, der optionalen Vier-Augen-Freigabe und der Archivierung abgeschlossener Gutachten behalten Sie den Überblick über Ihre Bewertungen."
       ]
     },
@@ -318,7 +318,7 @@
         },
         {
           "q": "Kann ich mein eigenes Firmenlogo verwenden?",
-          "a": "Ja. Sie hinterlegen Ihr Logo, Ihre Firmenfarbe, die zuständigen Fachpersonen und bis zu drei Verbandslogos."
+          "a": "Ja. Sie hinterlegen Ihr Logo, Ihre Firmenfarbe und die zuständigen Fachpersonen."
         },
         {
           "q": "Welche Standortdaten stehen zur Verfügung?",
