@@ -6,6 +6,10 @@
 
 export const APP_REGISTER_URL = 'https://app.valanto.ch/registrieren'
 
+/* Login für bestehende Konten. Ohne Sprachpräfix wie die Registrierung: Die App
+   leitet auf die Anmeldeseite in ihrer Standardsprache weiter (/de/login). */
+export const APP_LOGIN_URL = 'https://app.valanto.ch/login'
+
 /* Die AGB gibt es nur in der App – eine Fassung für Registrierung und
    Website (Fabian 18.10.2026); die Website verlinkt dorthin. */
 export const APP_TERMS_URL = 'https://app.valanto.ch/agb'

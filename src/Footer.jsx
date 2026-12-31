@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { Brand, SwissCross } from './Brand.jsx'
 import { APP_TERMS_URL } from './links.js'
+import { APP_LOGIN_URL } from './links.js'
 
 export default function Footer() {
   const { t } = useTranslation()
@@ -20,7 +21,7 @@ export default function Footer() {
             <a href="/#features">{t('nav.features')}</a>
             <a href="/#pricing">{t('nav.pricing')}</a>
             <a href="/software-immobilienbewertung/">{t('nav.valuation')}</a>
-            {/* "Login" kehrt zurück, sobald die App öffentlich erreichbar ist. */}
+            <a href={APP_LOGIN_URL}>{t('nav.login')}</a>
           </div>
           <div className="footer__col">
             <span className="footer__label">{t('footer.c2')}</span>

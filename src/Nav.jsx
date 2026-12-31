@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Brand } from './Brand.jsx'
-import { APP_REGISTER_URL } from './links.js'
+import { APP_LOGIN_URL, APP_REGISTER_URL } from './links.js'
 
 const LANGS = ['de', 'fr', 'en']
 const LANG_NAMES = { de: 'Deutsch', fr: 'Français', en: 'English' }
@@ -10,10 +10,6 @@ const LANG_NAMES = { de: 'Deutsch', fr: 'Français', en: 'English' }
 // Deutsch, darum zeigt auch die Website nur DE. Zum Reaktivieren dieses
 // Flag auf true setzen; die Locales (fr/en.json) bleiben gepflegt.
 export const LANG_SWITCH_ENABLED = false
-
-// "Login" ist bewusst entfernt, bis die App öffentlich erreichbar ist –
-// ein toter Login signalisiert Baustelle (nav.login-Key bleibt in den
-// Locales für die Rückkehr).
 
 function LangSwitch() {
   const { i18n } = useTranslation()
@@ -67,6 +63,9 @@ export default function Nav() {
         </nav>
         <div className="nav__right">
           {LANG_SWITCH_ENABLED && <LangSwitch />}
+          <a className="nav__login" href={APP_LOGIN_URL}>
+            {t('nav.login')}
+          </a>
           <a className="btn nav__try" href={APP_REGISTER_URL}>
             {t('nav.try')}
           </a>
@@ -88,6 +87,9 @@ export default function Nav() {
             {l.label}
           </a>
         ))}
+        <a href={APP_LOGIN_URL} onClick={() => setOpen(false)}>
+          {t('nav.login')}
+        </a>
         <a href={APP_REGISTER_URL} onClick={() => setOpen(false)}>
           {t('nav.try')}
         </a>
