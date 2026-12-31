@@ -10,7 +10,7 @@ export default function Datenschutz() {
       />
       <div className="inner legal-page__inner">
         <h1>Datenschutzerklärung</h1>
-        <p className="legal-page__stand">Stand: Dezember 2026</p>
+        <p className="legal-page__stand">Stand: Januar 2027</p>
 
         <h2>1. Verantwortliche</h2>
         <p>Verantwortlich für die Datenbearbeitung auf dieser Website ist:</p>
@@ -36,8 +36,9 @@ export default function Datenschutz() {
         <p>
           Kontaktdaten: Wenn Sie uns per E-Mail oder Kontaktformular kontaktieren,
           bearbeiten wir die von Ihnen mitgeteilten Angaben (Name, allenfalls Firma,
-          E-Mail-Adresse, Nachricht), um Ihre Anfrage zu beantworten. Der Versand
-          erfolgt über unseren E-Mail-Server.
+          E-Mail-Adresse, Nachricht), um Ihre Anfrage zu beantworten. Anfragen über
+          das Kontaktformular und unsere Antworten darauf speichern wir in der
+          Valanto-Applikation. Der E-Mail-Versand erfolgt über unseren E-Mail-Server.
         </p>
 
         <h2>3. Zweck und Rechtsgrundlage</h2>
@@ -80,8 +81,11 @@ export default function Datenschutz() {
         <p>
           Wir bearbeiten Personendaten nur so lange, wie es für die genannten Zwecke
           erforderlich ist. Server-Logdaten werden in der Regel nach 90 Tagen
-          gelöscht, Kontaktanfragen so lange, wie es die Bearbeitung und
-          Nachvollziehbarkeit erfordert.
+          gelöscht. Anfragen über das Kontaktformular löschen wir in der Applikation
+          12 Monate nach der Erledigung, zusammen mit unseren Antworten. E-Mails zu
+          Ihrer Anfrage bewahren wir so lange auf, wie es die Bearbeitung und
+          Nachvollziehbarkeit erfordert. In Datensicherungen können gelöschte Daten
+          für eine begrenzte Zeit weiter enthalten sein.
         </p>
 
         <h2>8. Ihre Rechte</h2>
